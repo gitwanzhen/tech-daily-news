@@ -324,6 +324,42 @@
     "id": "8e448f26274dfefa"
   },
   {
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each ...",
+    "full_content": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-11-30",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "read_time": 1,
+    "id": "918119b97d22407d"
+  },
+  {
+    "title": "People must remain in control of the future",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes mo...",
+    "full_content": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-11-30",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "read_time": 1,
+    "id": "a7cf6815d7e06832"
+  },
+  {
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients w...",
+    "full_content": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-11-30",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "read_time": 1,
+    "id": "421841b9f134c1a7"
+  },
+  {
     "title": "👍JeeSite AI 智枢：模型、工具、智能体、表单帮填，一处配置，处处用",
     "summary": "简介 JeeSite AI 基于 Spring AI 2.x 实现，结构清晰、代码简洁，既适合正式项目使用，也适合作为学习 AI 开发的参考。 这是一套可配置的 AI 能力平台。模型、工具、知识库和智能体都在后台维护，业务系统通过对话或接口...",
     "full_content": "简介 JeeSite AI 基于 Spring AI 2.x 实现，结构清晰、代码简洁，既适合正式项目使用，也适合作为学习 AI 开发的参考。 这是一套可配置的 AI 能力平台。模型、工具、知识库和智能体都在后台维护，业务系统通过对话或接口使用，不需要把 AI 逻辑写死在代码里。 这里的模型、工具、MCP 服务、向量库和智能体都在管理界面维...",
@@ -394,6 +430,30 @@
     "url": "https://www.oschina.net/news/503920/google-supercharging-transformer-residual-connections",
     "read_time": 1,
     "id": "b3ef5dcec161820c"
+  },
+  {
+    "title": "QuotaPanel v0.3.0 升级不用再去官网下载安装包",
+    "summary": "QuotaPanel 0.3.0：应用内升级、额度长图分享、第 17 个来源 OpenDesign。 QuotaPanel 是一个桌面面板，把 Claude、Codex、Cursor、DeepSeek 等 17 家 AI 服务的额度收进一张...",
+    "full_content": "QuotaPanel 0.3.0：应用内升级、额度长图分享、第 17 个来源 OpenDesign。 QuotaPanel 是一个桌面面板，把 Claude、Codex、Cursor、DeepSeek 等 17 家 AI 服务的额度收进一张卡片列表：5 小时窗口、每周额度、余额、下次重置时间，一个账号一张卡。账号、API Key 和浏览器登录态只存在本机，查询由客户端直接发往各家接口...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-11-30",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/503935",
+    "read_time": 1,
+    "id": "b7a33270f3e384b0"
+  },
+  {
+    "title": "LinkAndroid v2.6.0 多台手机一起控制，投屏快捷键可自定义",
+    "summary": "这一版把「控制手机」的 AI 从一台扩到多台，也给投屏加了一套可自定义的快捷键；任务失败会自动修复，并留下能回滚的历史。 LinkAndroid 用 adb 把 Android 手机接到电脑上，投屏、文件、Shell、Python 任务都在...",
+    "full_content": "这一版把「控制手机」的 AI 从一台扩到多台，也给投屏加了一套可自定义的快捷键；任务失败会自动修复，并留下能回滚的历史。 LinkAndroid 用 adb 把 Android 手机接到电脑上，投屏、文件、Shell、Python 任务都在一个窗口里完成。v2.6.0 把两件天天要做的操作往前推了一步：AI 能同时盯着几台手机，投屏也能用键盘代替鼠...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-11-30",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/503934",
+    "read_time": 1,
+    "id": "e71f18b497aeecbd"
   },
   {
     "title": "中国男篮vs黎巴嫩男篮",
