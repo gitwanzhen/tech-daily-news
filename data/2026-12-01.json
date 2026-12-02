@@ -108,6 +108,18 @@
     "id": "3c9cd2d87dd2d198"
   },
   {
+    "title": "Voxtral Transcribe 3: Under the hood.",
+    "summary": "Voxtral Transcribe 3 represents a significant improvement across transcription, diarization and context biasing capabili...",
+    "full_content": "<div class=\"relative lg:px-6 mx-auto max-w-232 w-full\"><div class=\"flex flex-col gap-4 lg:gap-10 w-full min-w-0 px-4 py-4 lg:px-0 lg:py-10\"><section class=\"relative w-full\"><p class=\"text-body-large text-text-primary mb-10\">Voxtral Transcribe 3 represents a significant improvement across transcription, diarization and context biasing capabilities. The supported list of languages is expanded to 53, including 22 official EU languages and many low-resource Asian and Indic languages</p><p class=\"text-body-large text-text-primary mb-10\">The Small version is built on <a class=\"underline font-semibold\" href=\"https://huggingface.co/mistralai/Mistral-Small-4-119B-2603\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral Small 4</a> and achieves state-of-the-art results across both transcription and diarization. The Mini variant is built on <a class=\"underline font-semibold\" href=\"https://huggingface.co/mistralai/Ministral-3-3B-Base-2512\" rel=\"noopener noreferrer\" target=\"_blank\">Ministral 3B</a>, enabling fast and accurate transcriptions on audios up to 60 minutes at a price of $0.003/min. Both models support context-biasing, enabling them to be used in production settings with domain-specific vocabulary.</p><p class=\"text-body-large text-text-primary mb-10\">In this blog post, we cover technical details of the Voxtral Transcribe 3 models, presenting evaluation results across transcription, diarization, context biasing and realtime transcription.</p><h3 class=\"text-h4 font-mistral text-current mb-5 not-first:mt-12\">Modeling</h3><h4 class=\"text-h5 font-mistral text-current mb-5\">Architecture</h4><p class=\"text-body-large text-text-primary mb-10\">The architecture of Voxtral Transcribe 3 follows that of Voxtral, as detailed in the…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-01",
+    "source": "Mistral AI",
+    "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+    "read_time": 9,
+    "id": "f020bd928fe66d3f"
+  },
+  {
     "title": "代码之外，人人都是创新者",
     "summary": "GOTC 2026 主会场上，开源中国董事长马越用一条时间轴讲完了公司创业的十八年：2008 年的开源社区，2013 年的源代码社区，2020 年的研发效能平台，2023 年的人工智能平台，2026 年的创新孵化平台。表面看是业务在不断升级...",
     "full_content": "GOTC 2026 主会场上，开源中国董事长马越用一条时间轴讲完了公司创业的十八年：2008 年的开源社区，2013 年的源代码社区，2020 年的研发效能平台，2023 年的人工智能平台，2026 年的创新孵化平台。表面看是业务在不断升级，背后其实是一个需要反复回答的问题 —— 开源中国到底服务谁。 2008 年，这个问题的答案很清楚：...",
@@ -154,6 +166,42 @@
     "url": "https://www.oschina.net/news/503936",
     "read_time": 1,
     "id": "a994cb4499e68e9a"
+  },
+  {
+    "title": "Dario Amodei 提议给前沿 AI 模型研发设等待期",
+    "summary": "Anthropic CEO Dario Amodei 近日发文提议给 AI 立法。其中最具争议的一条是：给前沿模型的研发设一个等待期，初始 60 到 90 天。 这是《We Must Pace the Frontier》的第二篇，11 月发...",
+    "full_content": "Anthropic CEO Dario Amodei 近日发文提议给 AI 立法。其中最具争议的一条是：给前沿模型的研发设一个&quot;等待期&quot;，初始 60 到 90 天。 这是《We Must Pace the Frontier》的第二篇，11 月发的。第一篇在九月，当时提了三步方案：公司内部派驻评审员、政府与行业共同治理节奏、美国与中国做安全协调同时守住出口管制。 这次...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-01",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/503961",
+    "read_time": 1,
+    "id": "bb907ddcf998326b"
+  },
+  {
+    "title": "uya-agent 1.0.0：进入内置 tmux 与真 tty 时代",
+    "summary": "uya-agent 是一个单文件的编程 Agent：一个静态 ELF，不要 node、python、glibc 和容器。1.0.0 里塞进了一件和「单文件」不太搭的事——一套 tmux式的窗口管理，和一个真 tty。 以前用 Agent 改...",
+    "full_content": "uya-agent 是一个单文件的编程 Agent：一个静态 ELF，不要 node、python、glibc 和容器。1.0.0 里塞进了一件和「单文件」不太搭的事——一套 tmux式的窗口管理，和一个真 tty。 以前用 Agent 改代码，想顺手敲条命令，得切到另一个终端。现在按 ctrl+b，再按 c，当前界面里就开出一个终端。它不是日志回放，也不是把命令...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-01",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/503959",
+    "read_time": 1,
+    "id": "ab026943524ccbcf"
+  },
+  {
+    "title": "Cursor 改名为 Grok Build，重写后的新版本速度最高提升到 10 倍",
+    "summary": "Cursor 这个名字没有了。11 月 30 日，它改名叫 Grok Build。 官方公告的原话是：今天，我们把 SpaceXSI 和 Cursor 的 AI 编程产品归到一个名字下：Grok Build。 产品结构变成了五块：Grok ...",
+    "full_content": "Cursor 这个名字没有了。11 月 30 日，它改名叫 Grok Build。 官方公告的原话是：&quot;今天，我们把 SpaceXSI 和 Cursor 的 AI 编程产品归到一个名字下：Grok Build。&quot; 产品结构变成了五块：Grok 是通用聊天助手，Grok Build 是给开发者和企业团队的编码应用，Grok Bot 是通用知识工作的 AI 队友，Grok API 提供语音和图像等...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-01",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/503953/cursor-is-now-grok-build",
+    "read_time": 1,
+    "id": "827b71258ace1e86"
   },
   {
     "title": "跟着总书记领略华夏大地非遗瑰宝",
