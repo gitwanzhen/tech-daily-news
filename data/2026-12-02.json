@@ -120,6 +120,42 @@
     "id": "0c2580ca41a4ceb4"
   },
   {
+    "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+    "summary": "Keyrings is a sampling-time watermark for LLM text, and TextOrca is its detector. Each token is drawn with the Gumbel-ma...",
+    "full_content": "<div class=\"relative lg:px-6 mx-auto max-w-232 w-full\"><div class=\"flex flex-col gap-4 lg:gap-10 w-full min-w-0 px-4 py-4 lg:px-0 lg:py-10\"><section class=\"relative w-full\"><ul class=\"mb-10 pl-5 flex flex-col gap-2 list-disc\"><li><p class=\"text-body-large text-current\"><strong>Keyrings</strong> is a sampling-time watermark for LLM text, and <strong>TextOrca</strong> is its detector. Each token is drawn with the <em>Gumbel-max trick</em>, using Gumbel noise from a secret PRF keyed on the previous tokens, so every individual step is <strong>exactly</strong> distributed as the model's next-token law. There is no logit bias and no reweighting.</p></li><li><p class=\"text-body-large text-current\"><strong>Keyrings</strong> holds <em>L</em> keyrings of <em>m</em> keys and samples one hidden keyring per request, which restores diversity across repeated prompts. As an option, Keyrings can also mix the keyed Gaussian with private noise at correlation ρ (the Gaussian copula of AutoMark, Gloaguen, Staab and Vechev, 2026), which trades a little detection power for more diversity.</p></li><li><p class=\"text-body-large text-current\"><strong>TextOrca</strong> returns a <strong>grounded conservative p-value</strong>: a weighted sum of exponentials with a closed-form tail. Nothing in it depends on our sampler, so it also scores TextSeal's per-token scores: on the same TextSeal outputs it detects more watermarked responses than TextSeal's official entropy-weighted detector.</p></li><li><p class=\"text-body-large text-current\">At matched diversity cost on 256-token ML4 outputs and 0.1% FPR target, Keyrings and Keyrings + Copula detect <strong>91–95%</strong> of watermarked responses, ahead of comparable SynthID-Text, textGrain, and TextSeal-2 (both official and with TextOrca), and keep that…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "Mistral AI",
+    "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+    "read_time": 9,
+    "id": "734f76824ec2007e"
+  },
+  {
+    "title": "Content authenticity and detection tools for generative AI transparency",
+    "summary": "What we are releasing todayToday Mistral announces the availability of generative output marking and detection in its pr...",
+    "full_content": "<div class=\"relative lg:px-6 mx-auto max-w-232 w-full\"><div class=\"flex flex-col gap-4 lg:gap-10 w-full min-w-0 px-4 py-4 lg:px-0 lg:py-10\"><section class=\"relative w-full\"><h2 class=\"text-h3 font-mistral text-current mb-5 pb-5 border-b border-border-primary not-first:mt-16\">What we are releasing today</h2><p class=\"text-body-large text-text-primary mb-10\">Today Mistral announces the availability of generative output marking and detection in its products and inference layer. Mistral relies on two complementary, but independent techniques to achieve this: metadata and watermarking.</p><p class=\"text-body-large text-text-primary mb-10\">Earlier this summer, we open-sourced a watermarking solution in close partnership with the Open Source community. We designed the solution with these partners and frameworks to add minimal latency so that the watermarked output is still generated with high throughput through our serving engines. In addition, we developed a new <a class=\"underline font-semibold\" href=\"https://mistral.ai/news/keyrings-textorca-watermark/\" rel=\"noopener noreferrer\" target=\"_blank\">watermarking scheme</a> to further advance the frontier of watermarking and make it usable at scale.</p><p class=\"text-body-large text-text-primary mb-10\">The marking feature we are releasing today builds on this, and relies on two complementary but independent techniques: watermarking and metadata. A watermark is an imperceptible, machine-detectable signal embedded directly in the output content itself. In addition to watermarking, we are also adding metadata to file outputs: the metadata includes a digital signature and timestamp, and follows the Coalition for Content Provenance and Authenticity (C2PA) specification, which is also an open technical standard. These two marks can be…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "Mistral AI",
+    "url": "https://mistral.ai/news/content-authenticity/",
+    "read_time": 10,
+    "id": "194a1a0c9f402eb5"
+  },
+  {
+    "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+    "summary": "Mistral develops open-weight frontier AI models that enterprises and institutions around the world rely on for sovereign...",
+    "full_content": "<div class=\"relative lg:px-6 mx-auto w-full max-w-322 lg:flex lg:gap-10\"><div class=\"flex flex-col gap-4 lg:gap-10 w-full min-w-0 px-4 py-4 lg:px-0 lg:py-10 pt-6\"><section class=\"relative w-full\"><p class=\"text-body-large text-text-primary mb-10\">Mistral develops open-weight frontier AI models that enterprises and institutions around the world rely on for <a class=\"underline font-semibold\" href=\"https://mistral.ai/sovereign-ai/\"><u>sovereign AI</u></a>. They need control over how their AI is customized, deployed and operated, including the freedom to choose different models for different tasks. Mistral Cloud provides that with Mistral models and select 3rd party, open-weight models available through one API on European infrastructure.<br /><br /><strong>Today, GLM-5.4, the new flagship coding and agentic model from Z.ai, joins Mistral Cloud on day zero. Customers already building with GLM-5.3 can access the new model through the same Mistral Cloud API.</strong></p><p class=\"text-body-large text-text-primary mb-10\">GLM-5.4 is the first model built on Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM-5.4 also takes image input, so your agents can work from UI screenshots and architecture diagrams.</p><p class=\"text-body-large text-text-primary mb-10\"><a class=\"underline font-semibold\" href=\"https://console.mistral.ai/\" rel=\"noopener noreferrer\" target=\"_blank\">Try GLM-5.4 now</a></p><h2 class=\"text-h3 font-mistral text-current mb-5 pb-5 border-b border-border-primary not-first:mt-16\">Built for coding and agents.</h2><p class=\"text-body-large text-text-primary mb-10\">GLM-5.4 is a step toward what <a class=\"underline font-semibold\" href=\"http://z.ai/\"><u>Z.ai</u></a> calls Generalized Coding, where code becomes the foundation fo…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "Mistral AI",
+    "url": "https://mistral.ai/news/glm-5-4/",
+    "read_time": 9,
+    "id": "3e57be52db52b819"
+  },
+  {
     "title": "OpenAI and AWS expand partnership at re:Invent",
     "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into productio...",
     "full_content": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
@@ -130,6 +166,78 @@
     "url": "https://openai.com/index/openai-aws-reinvent-2026",
     "read_time": 1,
     "id": "a9a14baf8353ca1b"
+  },
+  {
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT an...",
+    "full_content": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "read_time": 1,
+    "id": "395ef68e91e7b389"
+  },
+  {
+    "title": "Bringing dots to more people in ChatGPT",
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across ...",
+    "full_content": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "read_time": 1,
+    "id": "a9ce47e4af7f327f"
+  },
+  {
+    "title": "这款编程 Agent 为了优化体验，专门开发“定制”字体 OpenMono",
+    "summary": "一个等宽字体，90 种样式、9 个字重、5 种宽度、55 个代码连字，免费开源。 OpenMono 由 Anomaly 出品，SIL Open Font License 1.1 协议。它基于 Iosevka 构建。Iosevka 是 Bel...",
+    "full_content": "一个等宽字体，90 种样式、9 个字重、5 种宽度、55 个代码连字，免费开源。 OpenMono 由 Anomaly 出品，SIL Open Font License 1.1 协议。它基于 Iosevka 构建。Iosevka 是 Belleve Invis 做的著名等宽字体，Anomaly 用自家做的等宽字体编辑器 Punch 来生成 OpenMono。 Anomaly 做它是为了 OpenCode——那个覆盖终端、桌...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504002",
+    "read_time": 1,
+    "id": "ba53d19764080b73"
+  },
+  {
+    "title": "Cappy Agent 正式发布：让企业数据分析更简单、更智能",
+    "summary": "2026 年 11 月 26 日，飞轮科技正式发布企业数据分析 Agent Cappy。Cappy 用自然语言沉淀和复用业务规则，支持数据团队统一部署，提供 Web、IM、MCP 多种便捷访问入口，支持对话式智能数据分析和报表生成，让企业数...",
+    "full_content": "2026 年 11 月 26 日，飞轮科技正式发布企业数据分析 Agent Cappy。Cappy 用自然语言沉淀和复用业务规则，支持数据团队统一部署，提供 Web、IM、MCP 多种便捷访问入口，支持对话式智能数据分析和报表生成，让企业数据分析更简单、更智能，准确率达到 90% 以上。 越来越多用户开始在 Apache Doris 和 SelectDB 数仓上构建...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/503998",
+    "read_time": 1,
+    "id": "2aa1212c39017b0b"
+  },
+  {
+    "title": "所有人都用 AI 作弊，这家公司干脆要求技术面试时必须用 AI",
+    "summary": "一家 AI 创业公司把考核应聘者的“远程技术测试”环节取消了，理由很直接：所有人都在这上面作弊。 说这话的是 Warp 的 COO 兼首席人事官 Gabriella Garcia。Warp 是一家位于纽约的公司，核心业务是用 AI 自动化工...",
+    "full_content": "一家 AI 创业公司把考核应聘者的“远程技术测试”环节取消了，理由很直接：&quot;所有人都在这上面作弊。&quot; 说这话的是 Warp 的 COO 兼首席人事官 Gabriella Garcia。Warp 是一家位于纽约的公司，核心业务是用 AI 自动化工资、合规和福利流程。 据了解，该公司之前会让应聘者在面试之外的时间完成一项技术任务并提交结果，但 ...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/503996",
+    "read_time": 1,
+    "id": "d5c9486109a958db"
+  },
+  {
+    "title": "ty 1.0 正式发布：Rust 编写的 Python 类型检查器、已被 OpenAI 广泛部署使用",
+    "summary": "知名开源企业 Astral 宣布推出 ty 1.0 正式版，ty 是采用 Rust 写的 Python 类型检查器兼语言服务器，定位是 mypy、Pyright、Pyrefly 的替代品。和 uv、Ruff 出自同一家公司。 今年 3 月，...",
+    "full_content": "知名开源企业 Astral 宣布推出 ty 1.0 正式版，ty 是采用 Rust 写的 Python 类型检查器兼语言服务器，定位是 mypy、Pyright、Pyrefly 的替代品。和 uv、Ruff 出自同一家公司。 今年 3 月，OpenAI 收购 Astral，将其开源 Python 工具生态整合进 Codex。交易完成后，Astral 团队将加入 OpenAI 的 Codex 团队。 公告里说，t...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/503991/astral-ty-1-0",
+    "read_time": 1,
+    "id": "4fe329ba5cd1401c"
   },
   {
     "title": "朱德同志的一生是光辉战斗的一生",
@@ -298,5 +406,53 @@
     "url": "https://juejin.cn/post/7714365311848726547",
     "read_time": 1,
     "id": "aa8104df894549f0"
+  },
+  {
+    "title": "2027 年最火的 AI 项目出炉，No.1 易主！",
+    "summary": "2027 年最火的 AI 项目出炉，No.1 易主！ 1. 前言 每年年初，开源圈最期待的一份榜单就是「GitHub 年度星标增长榜」——它不看总 star 存量，而是看这一年里新增了多少 star，",
+    "full_content": "2027 年最火的 AI 项目出炉，No.1 易主！ 1. 前言 每年年初，开源圈最期待的一份榜单就是「GitHub 年度星标增长榜」——它不看总 star 存量，而是看这一年里新增了多少 star，",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7714586518954033192",
+    "read_time": 1,
+    "id": "4f58c1c36cff63a5"
+  },
+  {
+    "title": "返璞归真，我开始更新博客了",
+    "summary": "AI 输出的东西要么太多太用力，要么太完美了，他感受不到作者在写一篇文章的时候那种心流，和有些话自己写到自己心坎时的雀跃",
+    "full_content": "AI 输出的东西要么太多太用力，要么太完美了，他感受不到作者在写一篇文章的时候那种心流，和有些话自己写到自己心坎时的雀跃",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7714596044803670067",
+    "read_time": 1,
+    "id": "a54acd68f1887f35"
+  },
+  {
+    "title": "别急着上框架：300 行写一个生产可用的 Agent 循环",
+    "summary": "把 Agent 拆到只剩五件事：状态怎么存、工具怎么调、上下文怎么省、失败怎么恢复、结果怎么验证。附 300 行可直接跑的循环实现。",
+    "full_content": "把 Agent 拆到只剩五件事：状态怎么存、工具怎么调、上下文怎么省、失败怎么恢复、结果怎么验证。附 300 行可直接跑的循环实现。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7714609501160128562",
+    "read_time": 1,
+    "id": "d1b6c71b29a37849"
+  },
+  {
+    "title": "Claude Code 团队是如何做代码审查的",
+    "summary": "我们之前说过，Claude Code 自身约 90% 的代码都是 Claude 写的。那么在这个产出量下，代码怎么审？还有人读代码吗？出了问题谁来兜住？ 这篇文章讲的是 Claude Code 团队的",
+    "full_content": "我们之前说过，Claude Code 自身约 90% 的代码都是 Claude 写的。那么在这个产出量下，代码怎么审？还有人读代码吗？出了问题谁来兜住？ 这篇文章讲的是 Claude Code 团队的",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7714593032323645466",
+    "read_time": 1,
+    "id": "d17754321ba098e0"
   }
 ]
