@@ -1,5 +1,17 @@
 [
   {
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle:We strongly support t...",
+    "full_content": "<div class=\"\"><article class=\"EaEYjq_Article\"><span hidden=\"\"></span><div class=\"EaEYjq_ContentWrapper\"><div class=\"PA4F1q_body\"><p class=\"PA4F1q_reading-column post-text\"><em>A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle</em>:</p><p class=\"PA4F1q_reading-column post-text\">We strongly support the <a href=\"https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\" id=\"base-ui-_R_fkrninpfiv9kcnnb_\">guidance issued</a> by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.</p></div></div></article></div><!--$--><!--/$-->",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "read_time": 5,
+    "id": "5d571233467b8065"
+  },
+  {
     "title": "习近平为金正恩举行欢迎仪式",
     "summary": "习近平为金正恩举行欢迎仪式",
     "full_content": "习近平为金正恩举行欢迎仪式<br /><img src=\"http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png\" />",
@@ -190,6 +202,30 @@
     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "read_time": 1,
     "id": "a9ce47e4af7f327f"
+  },
+  {
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NI...",
+    "full_content": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "read_time": 1,
+    "id": "02d82fd4f8c05e48"
+  },
+  {
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate s...",
+    "full_content": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-02",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/godaddy",
+    "read_time": 1,
+    "id": "681a0ed62878c342"
   },
   {
     "title": "这款编程 Agent 为了优化体验，专门开发“定制”字体 OpenMono",
