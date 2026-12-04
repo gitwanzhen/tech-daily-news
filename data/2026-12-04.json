@@ -252,6 +252,30 @@
     "id": "c55fb93418110439"
   },
   {
+    "title": "QuotaPanel v0.4.0 支持自定义额度源，界面支持俄语",
+    "summary": "额度源从 17 个开到 28 个，你还能自己再接一个。 QuotaPanel 是个桌面小面板，把 Claude、Codex、Cursor、DeepSeek 这些分散在各家后台的额度收进一张卡片：用了多少、还剩多少、什么时候重置。这一版做了三...",
+    "full_content": "额度源从 17 个开到 28 个，你还能自己再接一个。 QuotaPanel 是个桌面小面板，把 Claude、Codex、Cursor、DeepSeek 这些分散在各家后台的额度收进一张卡片：用了多少、还剩多少、什么时候重置。这一版做了三件事：额度源补到 28 个并开放自定义接口，查询失败不再把上次的数据冲成红色「已超限」，界面多了俄语。 :arr...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-04",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504072",
+    "read_time": 1,
+    "id": "c056b585e69054dd"
+  },
+  {
+    "title": "phimint：Rust 写的终端 AI 编程 agent — v0.16.0 发布：doctor 探针裁决、模型降级链与发布签名校验",
+    "summary": "phimint v0.16.0 已发布（2026-12-04）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版讲三件事：给 agent 一条...",
+    "full_content": "phimint v0.16.0 已发布（2026-12-04）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版讲三件事：给 agent 一条能进 CI 的体检裁决、模型降级不再静默、升级先验签再换二进制。 phimint doctor：一条 CI 能门禁的裁决 agent 干活前最怕的是「配...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-04",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504071",
+    "read_time": 1,
+    "id": "a95a1ea3d8d0b7a2"
+  },
+  {
     "title": "总书记常念的县委书记",
     "summary": "总书记常念的县委书记",
     "full_content": "总书记常念的县委书记",
