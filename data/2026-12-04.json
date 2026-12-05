@@ -240,6 +240,18 @@
     "id": "3b4a5ae71dcaca3f"
   },
   {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, sh...",
+    "full_content": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-04",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "read_time": 1,
+    "id": "cb0c8bb2fd225cee"
+  },
+  {
     "title": "DeepSeek 发布开源 AI 风险管控文件",
     "summary": "DeepSeek 在官网发布了一份《Deepseek AI 系统性风险管理政策摘要》。这份文件不长，但有一处内容值得关注：当模型能力达到或超过全球前沿水平时，除非能证明剩余风险与安全红线之间有充分的安全裕度，否则不得公开模型权重。 Deep...",
     "full_content": "DeepSeek 在官网发布了一份《Deepseek AI 系统性风险管理政策摘要》。这份文件不长，但有一处内容值得关注：当模型能力达到或超过全球前沿水平时，除非能证明剩余风险与安全红线之间有充分的安全裕度，否则不得公开模型权重。 DeepSeek 一直是开源阵营里最激进的那一家——MIT 协议、全套权重、连推理工具代码都放出来。...",
@@ -586,6 +598,18 @@
     "url": "https://juejin.cn/post/7715099342596603931",
     "read_time": 1,
     "id": "9b278f3cd0941509"
+  },
+  {
+    "title": "Gemini 杀疯了，反重力给我用爽了！分享 8 个 Antigravity 使用技巧",
+    "summary": "从审后台需求到验收手机页面，分享我实际用过的 8 个 Antigravity 技巧，包括与 Codex 分工、用 /btw 追问、用 /browser 验收，以及在手机上接着聊。",
+    "full_content": "从审后台需求到验收手机页面，分享我实际用过的 8 个 Antigravity 技巧，包括与 Codex 分工、用 /btw 追问、用 /browser 验收，以及在手机上接着聊。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-04",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7715326207738265610",
+    "read_time": 1,
+    "id": "f73064edde4054e0"
   },
   {
     "title": "目击者约瑟芬",
