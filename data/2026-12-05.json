@@ -1,5 +1,17 @@
 [
   {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "summary": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in so...",
+    "full_content": "<div class=\"\"><article class=\"EaEYjq_Article\"><span hidden=\"\"></span><div class=\"EaEYjq_ContentWrapper\"><div class=\"PA4F1q_body\"><p class=\"PA4F1q_reading-column post-text\">In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.</p><p class=\"PA4F1q_reading-column post-text\"></p><p class=\"PA4F1q_reading-column post-text\">We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\" id=\"base-ui-_R_1u6rninpfiv9kcnnb_\">its December 2 announcement</a>.</p><p class=\"PA4F1q_reading-column post-text\"></p><p class=\"PA4F1q_reading-column post-text\">We strongly support the <a href=\"https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\" id=\"base-ui-_R_3qarninpfiv9kcnnb_\">government’s call</a><u class=\"PA4F1q_underline\"> </u>to speed up the move to post-quantum cryptography— the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to <a href=\"https://github.com/anthropics/formal-math/tree/main/lattices\" id=\"base-ui-_R_3tarninpfiv9kcnnb_\">Anthropic’s recent papers on latt…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-05",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "read_time": 10,
+    "id": "5a7dfd93e3800ab9"
+  },
+  {
     "title": "5页AI论文攻克百年数学难题",
     "summary": "5页AI论文攻克百年数学难题",
     "full_content": "5页AI论文攻克百年数学难题<br /><img src=\"http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png\" />",
@@ -322,6 +334,18 @@
     "url": "https://openai.com/index/expanding-ai-access-california-government",
     "read_time": 1,
     "id": "36c9e1ec4903dcc8"
+  },
+  {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quant...",
+    "full_content": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-05",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "read_time": 1,
+    "id": "870ba9272c2fa823"
   },
   {
     "title": "总书记高度重视全面依法治国工作",
@@ -670,6 +694,42 @@
     "url": "https://juejin.cn/post/7715326207739150346",
     "read_time": 1,
     "id": "b3207f2b42210c31"
+  },
+  {
+    "title": "WorkBuddy 固然很香，但豆姐她免费呀",
+    "summary": "我本来只想看看豆包工作的积分消耗速度。测了一晚上，一分没花——顺手摸到了一个免费使用 DeepSeek 的秘诀。 WorkBuddy 我用了大半年，确实香——排版顺手，长文档读得稳，做出来的 PPT",
+    "full_content": "我本来只想看看豆包工作的积分消耗速度。测了一晚上，一分没花——顺手摸到了一个免费使用 DeepSeek 的秘诀。 WorkBuddy 我用了大半年，确实香——排版顺手，长文档读得稳，做出来的 PPT",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-05",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7715678521902186505",
+    "read_time": 1,
+    "id": "074110be636f6fb5"
+  },
+  {
+    "title": "本机 AGY 环境备份、跨平台改造与新机一键初始化实战",
+    "summary": "把 1.4 GB ~/.gemini 浓缩成 1.1 MB 私有备份库：拆解白名单 sync.py、多机 JSON 合并、防泄密门禁、跨平台改造、Chrome 扩展锁 ID 与一键 init.sh。",
+    "full_content": "把 1.4 GB ~/.gemini 浓缩成 1.1 MB 私有备份库：拆解白名单 sync.py、多机 JSON 合并、防泄密门禁、跨平台改造、Chrome 扩展锁 ID 与一键 init.sh。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-05",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7715391159489478656",
+    "read_time": 1,
+    "id": "5f1d8d7c88989816"
+  },
+  {
+    "title": "项目级 .agent/ 隔离、双协议 Hooks 与只读 DB/Redis 插件实战",
+    "summary": "多 AI 工具共存仓库实战：用 .agent/ 实现零跨工具依赖，用词法/heredoc/Python AST 写防逃逸双协议 Hooks，并打造凭据零暴露的 K3s 只读 DB/Redis 插件。",
+    "full_content": "多 AI 工具共存仓库实战：用 .agent/ 实现零跨工具依赖，用词法/heredoc/Python AST 写防逃逸双协议 Hooks，并打造凭据零暴露的 K3s 只读 DB/Redis 插件。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-05",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7715394391153885224",
+    "read_time": 1,
+    "id": "21631d255821e90a"
   },
   {
     "title": "编个丈夫",
