@@ -324,6 +324,30 @@
     "id": "1ffb7389ff7cb1b2"
   },
   {
+    "title": "Termexo v0.21.5 发布，新增手机远程终端图片粘贴与上传进度",
+    "summary": "Termexo 是一个开源的本地 AI 编程终端工作台，可以把 Codex CLI、Claude Code 等会话集中在同一工作区，离开电脑后也能通过手机继续操作。v0.21.5 改进了多终端切换和远程交互。 终端切换器可以搜索标签，悬停时...",
+    "full_content": "Termexo 是一个开源的本地 AI 编程终端工作台，可以把 Codex CLI、Claude Code 等会话集中在同一工作区，离开电脑后也能通过手机继续操作。v0.21.5 改进了多终端切换和远程交互。 终端切换器可以搜索标签，悬停时放大当前卡片并预览近期输出。靠近边缘时，列表会滑动，露出被遮住的卡片，方便先确认内容再切换。终端里的...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-06",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504085",
+    "read_time": 1,
+    "id": "31b82c4c08828704"
+  },
+  {
+    "title": "Apache Casbin 发布 AI Agent 零信任授权白皮书",
+    "summary": "Apache Casbin 社区发布白皮书《Zero Trust Authorization for AI Agents》，面向安全负责人和架构师，讨论 AI Agent 进入生产后如何用零信任的方法做授权。 白皮书认为，Agent 在运行...",
+    "full_content": "Apache Casbin 社区发布白皮书《Zero Trust Authorization for AI Agents》，面向安全负责人和架构师，讨论 AI Agent 进入生产后如何用零信任的方法做授权。 白皮书认为，Agent 在运行时自己决定调用哪些工具、带什么参数，而影响它决定的文本可能来自用户、网页、邮件、共享文档、其他工具的输出或其他 Agent。Agent 不...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-06",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504081",
+    "read_time": 1,
+    "id": "1f47f11d2bda5ac4"
+  },
+  {
     "title": "从张居正法之必行看总书记用典考量",
     "summary": "从张居正法之必行看总书记用典考量",
     "full_content": "从张居正法之必行看总书记用典考量",

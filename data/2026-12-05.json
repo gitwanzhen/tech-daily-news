@@ -348,6 +348,18 @@
     "id": "870ba9272c2fa823"
   },
   {
+    "title": "Verre 0.6.0 发布，降低空闲占用并支持手机推送",
+    "summary": "开源 AI 编程命令行客户端 Verre 于 12 月 4 日发布 0.5.6 和 0.6.0。Verre 基于 Rust 和系统原生 WebView（Tauri 2），可在同一窗口使用本机已安装并登录的 Codex、Claude Code...",
+    "full_content": "开源 AI 编程命令行客户端 Verre 于 12 月 4 日发布 0.5.6 和 0.6.0。Verre 基于 Rust 和系统原生 WebView（Tauri 2），可在同一窗口使用本机已安装并登录的 Codex、Claude Code 等编程代理，也支持自定义 ACP 工具。Verre 不注入系统提示词或 MCP，可在「原始日志」中查看底层通信。 0.6.0 主要更新 降低后台占用。后台...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-05",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504076",
+    "read_time": 1,
+    "id": "312b8860cfaf9c58"
+  },
+  {
     "title": "总书记高度重视全面依法治国工作",
     "summary": "总书记高度重视全面依法治国工作",
     "full_content": "总书记高度重视全面依法治国工作",
