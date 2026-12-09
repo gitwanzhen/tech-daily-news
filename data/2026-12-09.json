@@ -240,6 +240,18 @@
     "id": "87fce9454cc611f5"
   },
   {
+    "title": "How much water and electricity does AI use?",
+    "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, m...",
+    "full_content": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-09",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "read_time": 1,
+    "id": "9194c86a087a3e7c"
+  },
+  {
     "title": "Nano Banana 3 上手实测：出图质感差一口气，AI 修图终于能分图层了",
     "summary": "先说结论 谷歌这次发布的 Nano Banana 3，如果只拿「一句提示词出一张图」去比，它还追不上 ChatGPT Images 2.6：画面偏脏、材质有塑料感、构图不够讲究。 但如果你经常要改图 —— 换一件衣服、挪一盏灯、把产品名换掉...",
     "full_content": "先说结论 谷歌这次发布的 Nano Banana 3，如果只拿「一句提示词出一张图」去比，它还追不上 ChatGPT Images 2.6：画面偏脏、材质有塑料感、构图不够讲究。 但如果你经常要改图 —— 换一件衣服、挪一盏灯、把产品名换掉、导出一张透明底素材 —— 那 Nano Banana 3 是目前最值得一试的模型。它的重点不在「画得多漂亮」，...",
@@ -262,6 +274,42 @@
     "url": "https://www.oschina.net/news/504147",
     "read_time": 1,
     "id": "01e34b85e5290a5b"
+  },
+  {
+    "title": "蚂蚁发布 LingDT-Decision-Fast-1.0，决策与信息抽取模型",
+    "summary": "一个 agent 跑完一次任务，中间要做多少次判断？选哪个工具、走哪个分支、从一堆候选里挑一个、从原文里抠出订单号。这些动作每一次都不难，但次数多，而且每一次都要等模型把答案一个字一个字吐出来。 蚂蚁数科 12 月发布 LingDT-Dec...",
+    "full_content": "一个 agent 跑完一次任务，中间要做多少次判断？选哪个工具、走哪个分支、从一堆候选里挑一个、从原文里抠出订单号。这些动作每一次都不难，但次数多，而且每一次都要等模型把答案一个字一个字吐出来。 蚂蚁数科 12 月发布 LingDT-Decision-Fast-1.0，针对的正是这件事。它的做法是不逐 token 生成。 模型基于百灵 Ling...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-09",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504162",
+    "read_time": 1,
+    "id": "0443ce9de7c1590a"
+  },
+  {
+    "title": "Cloudflare CLI (cf) 1.0 正式 GA，人类和编码 Agent 都适用的 CLI 工具",
+    "summary": "Cloudflare 的 CLI 工具 cf 1.0 正式发布了，官方说它现在是「所有 Cloudflare 项目——新的和已有的——推荐的默认 CLI」。 但这不是重点。重点在它的一句话介绍里：「One CLI for all of Cl...",
+    "full_content": "Cloudflare 的 CLI 工具 cf 1.0 正式发布了，官方说它现在是「所有 Cloudflare 项目——新的和已有的——推荐的默认 CLI」。 但这不是重点。重点在它的一句话介绍里：「One CLI for all of Cloudflare, built for humans and coding agents」。 一个 CLI，给人用，也给编码 agent 用。 这句话后面藏着 2900 多条命令。这...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-09",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504159/cloudflarecli-1-0-general-availability",
+    "read_time": 1,
+    "id": "8bffc641704d747a"
+  },
+  {
+    "title": "免费电子书网站「古腾堡」恢复访问，曾被“Claude kiddies”攻击导致下线",
+    "summary": "1971 年成立的古腾堡项目（Project Gutenberg），是历史上最老的数字图书馆，它提供了几万本电子书籍（绝大多数是版权已过期的作品），用户无需注册或付费即可访问。 11 月 15 日，有人用已故 CEO 的凭据黑进了该网站，并...",
+    "full_content": "1971 年成立的古腾堡项目（Project Gutenberg），是历史上最老的数字图书馆，它提供了几万本电子书籍（绝大多数是版权已过期的作品），用户无需注册或付费即可访问。 11 月 15 日，有人用已故 CEO 的凭据黑进了该网站，并在多个热门书籍页面里塞上色情网站的链接。工作人员几小时后发现，确认了系统被入侵，但没有数据被...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-09",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504158/project-gutenberg-stuck-offline-by-claude-kiddies",
+    "read_time": 1,
+    "id": "a606ac19c781de8b"
   },
   {
     "title": "习近平同冰岛总统互致贺电",
