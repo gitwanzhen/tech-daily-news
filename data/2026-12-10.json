@@ -1,5 +1,17 @@
 [
   {
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "summary": "In August 2026, we published our most recent Risk Report, a regular assessment of the level of catastrophic risk our AI ...",
+    "full_content": "<div class=\"\"><article class=\"EaEYjq_Article\"><span hidden=\"\"></span><div class=\"EaEYjq_ContentWrapper\"><div class=\"PA4F1q_body\"><p class=\"PA4F1q_reading-column post-text\">In August 2026, we published our most recent <a href=\"https://www.anthropic.com/aug-2026-risk-report\">Risk Report</a>, a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it.</p><p class=\"PA4F1q_reading-column post-text\">Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&amp;D).<sup class=\"caption PA4F1q_sup PA4F1q_footnote-marker\"><a class=\"PA4F1q_footnote-ref\" href=\"https://www.anthropic.com/news/risk-report-updates#footnote-1\" id=\"footnote-ref-1\">1</a></sup></p><p class=\"PA4F1q_reading-column post-text\"><strong>Alignment.</strong> Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August. In August, we thought the evidence suggested “very low” risk, although we rated it “low” as a precaution while we analyzed several cybersecurity evaluation incidents. This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as “Model 7” in our updates) is substantially more capable than the models covered by our August Risk Report, which makes it inherently harder than before to be confident in our assessments.</p><p class=\"PA4F1q_reading-column post-text\">In all, our evidence leaves room for a wide range of views about risk, and, as a result, our new assessment partly relies on subjective judgments. Our update details how we’re improving our evaluations and mit…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-10",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "read_time": 9,
+    "id": "d4f72137bf5596fd"
+  },
+  {
     "title": "英国明年实施未成年人社媒禁令",
     "summary": "英国明年实施未成年人社媒禁令",
     "full_content": "英国明年实施未成年人社媒禁令<br /><img src=\"http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png\" />",
@@ -252,6 +264,54 @@
     "id": "329092bf245ef17d"
   },
   {
+    "title": "Investing in San Francisco",
+    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing pr...",
+    "full_content": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-10",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "read_time": 1,
+    "id": "eb02142806d94e82"
+  },
+  {
+    "title": "Honoring human rights defenders",
+    "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, ma...",
+    "full_content": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-10",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "read_time": 1,
+    "id": "849ecc6332303d18"
+  },
+  {
+    "title": "Additional privacy information for Australian users",
+    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Austr...",
+    "full_content": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-10",
+    "source": "OpenAI",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "read_time": 1,
+    "id": "ba319ed3d5e382ef"
+  },
+  {
+    "title": "Reconstructing molecular structures with AI",
+    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert result...",
+    "full_content": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-10",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "read_time": 1,
+    "id": "35b2e1ca87c383ee"
+  },
+  {
     "title": "向 ChatGPT 提问一次耗费多少水和电？OpenAI 把两笔账算了一遍",
     "summary": "关于 AI 有多耗水耗电，这几年流传的说法从「一封一百字的邮件相当于一瓶水」到「一次典型提问只耗五滴水」，差了三个数量级。OpenAI 12 月 9 日发了一份报告，想把这个问题的口径说清楚。他们的解释很朴素：不同研究测的根本不是同一件事。...",
     "full_content": "关于 AI 有多耗水耗电，这几年流传的说法从「一封一百字的邮件相当于一瓶水」到「一次典型提问只耗五滴水」，差了三个数量级。OpenAI 12 月 9 日发了一份报告，想把这个问题的口径说清楚。他们的解释很朴素：不同研究测的根本不是同一件事。有的只算数据中心自身消耗的直接用水用电，有的把发电时消耗的水也算进去，再加...",
@@ -286,6 +346,18 @@
     "url": "https://www.oschina.net/news/504194/openrouter-ai-state-of-ai-2026",
     "read_time": 1,
     "id": "4f6bd0064ea79f87"
+  },
+  {
+    "title": "Go Agent 框架 covonaut v1.1.8 发布，ACP、A2A协议补齐，工具运行时加固",
+    "summary": "covonaut 是一个面向生产环境的 Go Agent 框架，MIT 许可，要求 Go 1.25 以上。框架包含 Agent 运行时（agentcore）、内置工具集、多个模型 Provider（OpenAI 兼容、Anthropic、G...",
+    "full_content": "covonaut 是一个面向生产环境的 Go Agent 框架，MIT 许可，要求 Go 1.25 以上。框架包含 Agent 运行时（agentcore）、内置工具集、多个模型 Provider（OpenAI 兼容、Anthropic、Gemini、Bedrock、Vertex、Mistral、Copilot）、终端界面，以及 ACP、AG-UI、A2UI、A2A 四种协议的接入层。v1.1.8 已经发布，相比 v1.1.7 有 ...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-10",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504199",
+    "read_time": 1,
+    "id": "d28f4a21398a1aa2"
   },
   {
     "title": "总书记这样勉励文艺工作者",
