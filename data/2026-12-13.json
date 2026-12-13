@@ -108,6 +108,18 @@
     "id": "0ec307dbfaa8edca"
   },
   {
+    "title": "Verre 0.6.7 发布，支持离线图表预览、数据目录迁移与超长会话流畅渲染",
+    "summary": "开源 AI 编程命令行客户端 Verre 已发布 0.6.7（涵盖 0.6.1 至 0.6.7 更新），并已收录进 Agent Client Protocol（ACP）官方客户端名录。Verre 基于 Rust 和系统原生 WebView（...",
+    "full_content": "开源 AI 编程命令行客户端 Verre 已发布 0.6.7（涵盖 0.6.1 至 0.6.7 更新），并已收录进 Agent Client Protocol（ACP）官方客户端名录。Verre 基于 Rust 和系统原生 WebView（Tauri 2），主程序约 14 MB，可在同一窗口使用本机已安装并登录的 Claude Code、Codex 及 20 种内置 ACP 编程代理，也支持自定义 ACP 工具。V...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-13",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504242",
+    "read_time": 1,
+    "id": "5a69b272863bfaee"
+  },
+  {
     "title": "习近平离京赴迈阿密",
     "summary": "习近平离京赴迈阿密",
     "full_content": "习近平离京赴迈阿密",
@@ -226,6 +238,42 @@
     "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%E5%9D%90%E9%A3%9E%E6%9C%BA%E5%B8%A6%E5%85%85%E7%94%B5%E5%AE%9D%E8%A6%81%E6%B1%82%E5%86%8D%E5%8D%87%E7%BA%A7",
     "read_time": 1,
     "id": "235e9fefb37a2c12"
+  },
+  {
+    "title": "AI 会写界面之后，组件库的竞争方向反了",
+    "summary": "能编码成规则的才存在／你的命名再优雅，只要不像它见过的，就会被写错／禁止解决不了长尾，只有收费可以／一个能进周报的数字，比一百条规范有用／工具越强，约束越值钱。",
+    "full_content": "能编码成规则的才存在／你的命名再优雅，只要不像它见过的，就会被写错／禁止解决不了长尾，只有收费可以／一个能进周报的数字，比一百条规范有用／工具越强，约束越值钱。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-13",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7718379947174363170",
+    "read_time": 1,
+    "id": "6b2cf32b4f2fabce"
+  },
+  {
+    "title": "实测：AI Agent 从零开发完整后台系统（228 条测试 / 独立复核 89 分）",
+    "summary": "冻结 Agent、模型、技术栈与提示词，AI 从零交付 Express+SQLite 后台：18条API、权限矩阵60格全覆盖、负面测试与变异检查、计时侧信道缺陷的发现与修复全记录。含可执行建议：怎么",
+    "full_content": "冻结 Agent、模型、技术栈与提示词，AI 从零交付 Express+SQLite 后台：18条API、权限矩阵60格全覆盖、负面测试与变异检查、计时侧信道缺陷的发现与修复全记录。含可执行建议：怎么",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-13",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7718256904187199498",
+    "read_time": 1,
+    "id": "2d0e001f11b653cc"
+  },
+  {
+    "title": "AI 软件工厂长什么样？拆解 Open Factory Spec 和一座 Go 工厂",
+    "summary": "当团队从使用单个 Coding Agent 演进到并发调度几十个 Agent 时，瓶颈已从单纯的代码编写转向任务调度、工作区隔离、安全治理与结果评测。本文深度拆解 Open Factory Spec。",
+    "full_content": "当团队从使用单个 Coding Agent 演进到并发调度几十个 Agent 时，瓶颈已从单纯的代码编写转向任务调度、工作区隔离、安全治理与结果评测。本文深度拆解 Open Factory Spec。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-13",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7718234148388782080",
+    "read_time": 1,
+    "id": "0ec26246f5b97326"
   },
   {
     "title": "王俊凯“当·潮汐漫溢”演唱会",
