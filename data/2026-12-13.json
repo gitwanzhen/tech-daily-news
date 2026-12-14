@@ -120,6 +120,18 @@
     "id": "5a69b272863bfaee"
   },
   {
+    "title": "covo-agent 1.1.1 发布：完善 ACP/MCP 集成，加固运行安全与终端体验",
+    "summary": "covo-agent 是一个运行在终端里的通用型 AI Agent，提供 general、code、cyber 三种工作模式，覆盖日常知识工作、软件开发、安全侦察与验证等场景。它带有交互式 TUI、工具调用、持久上下文和技能系统，并支持 M...",
+    "full_content": "covo-agent 是一个运行在终端里的通用型 AI Agent，提供 general、code、cyber 三种工作模式，覆盖日常知识工作、软件开发、安全侦察与验证等场景。它带有交互式 TUI、工具调用、持久上下文和技能系统，并支持 MCP、ACP、LSP 等扩展集成，以 AGPL-3.0 协议开源。 1.1.1 版本现已发布。这次更新以稳定性和边界加固为主：一...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-13",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504262",
+    "read_time": 1,
+    "id": "700bc2e389afaaf2"
+  },
+  {
     "title": "习近平离京赴迈阿密",
     "summary": "习近平离京赴迈阿密",
     "full_content": "习近平离京赴迈阿密",
