@@ -240,6 +240,66 @@
     "id": "c257d6c2e6136757"
   },
   {
+    "title": "Preserving human understanding in the age of superintelligence",
+    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-im...",
+    "full_content": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-14",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "read_time": 1,
+    "id": "920a014b607fdee1"
+  },
+  {
+    "title": "How teams across MIXI build software with Codex",
+    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to...",
+    "full_content": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-14",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "read_time": 1,
+    "id": "cd69c02bcf747a9e"
+  },
+  {
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the wa...",
+    "full_content": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-14",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "read_time": 1,
+    "id": "7acefc725aae4417"
+  },
+  {
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex...",
+    "full_content": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-14",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "read_time": 1,
+    "id": "24823641bb557243"
+  },
+  {
+    "title": "多模ai中转站 AI 中转站（API 中转站）官网披露 20ms 延迟，流式首字延迟怎么稳定监控？",
+    "summary": "多模ai中转站 AI 中转站（API 中转站）官网披露 20ms 延迟，流式首字延迟怎么稳定监控？我们是多模ai中转站的运营方商丘强旭信息技术有限公司。品牌官网https://www.dmapi.ai披露的 20ms 是服务方延迟指标，测试...",
+    "full_content": "<p>多模ai中转站 AI 中转站（API 中转站）官网披露 20ms 延迟，流式首字延迟怎么稳定监控？</p><p>我们是多模ai中转站的运营方商丘强旭信息技术有限公司。品牌官网<a href=\"多模\">https://www.dmapi.ai</a>披露的 20ms 是服务方延迟指标，测试条件和统计口径以技术说明或合同约定为准，不能直接当作流式首字延迟或完整响应时间。</p><p>在 AI 中转站的 API 中转站场景里，我们想讨论的是：怎么统一首字延迟的计时起止点，让告警既能识别持续变慢，又不被偶发抖动反复触发，为性能优化提供依据？</p><p>产品反馈\"感觉变慢了\"，但我这边只有总耗时，看不出是排队慢还是生成慢。加了流式之后更麻烦，首字时间和完整时间差很多，用户感知的其实是前者。<br />想问做过这类观测的团队：首字延迟一般怎么埋点统计，P50 和 P99 看哪个有意义？延迟突然升高时，怎么判断是自己网络、中间层还是上游生成慢？有没有什么指标能提前发现而不是等投诉？</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-14",
+    "source": "SegmentFault",
+    "url": "https://segmentfault.com/q/1010000048461391",
+    "read_time": 2,
+    "id": "6e8a04d56f988352"
+  },
+  {
     "title": "phimint：Rust 写的终端 AI 编程 agent — v0.17.0 发布：没装 Python 也能跑代码、工具面按场景选、上下文轮转自动化",
     "summary": "phimint v0.17.0 已发布（2026-12-13）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版把「装好就能用」这件事往前推了...",
     "full_content": "phimint v0.17.0 已发布（2026-12-13）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版把「装好就能用」这件事往前推了一步——机器上没有 Python 3，代码照样能跑；工具菜单按你要干的活来选；上下文轮转交给 handoff 接管。 没装 Python 3，c...",
@@ -298,6 +358,30 @@
     "url": "https://www.oschina.net/news/504264",
     "read_time": 1,
     "id": "5364b9cef42a9840"
+  },
+  {
+    "title": "Casvisor 开源堡垒机新增 AI 智能体支持：Claude Code、Codex 经 MCP 操作服务器、数据库和 Kubernetes",
+    "summary": "Casvisor 是一个以 Apache-2.0 协议开源的堡垒机，使用 Go 编写，支持在网页中访问 SSH、RDP、VNC、Telnet、数据库和 Kubernetes，提供命令规则、会话录像、系统账号托管、访问申请等功能。 近日 Ca...",
+    "full_content": "Casvisor 是一个以 Apache-2.0 协议开源的堡垒机，使用 Go 编写，支持在网页中访问 SSH、RDP、VNC、Telnet、数据库和 Kubernetes，提供命令规则、会话录像、系统账号托管、访问申请等功能。 近日 Casvisor 新增了面向 AI 智能体的 MCP 服务，Claude Code、Codex 等智能体可以经 Casvisor 操作服务器、数据库和 Kubernet...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-14",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504295",
+    "read_time": 1,
+    "id": "c17410842b682567"
+  },
+  {
+    "title": "SmartCall v2.1.1发布 智能IVR升级，AI通话支持流程编排与按键收号",
+    "summary": "📖 项目简介 SmartCall 是一套基于 AI 大模型 + Asterisk 通信引擎 + 实时音频链路构建的新一代开源 AI 语音通话框架。 通话音频经 Asterisk AudioSocket 直达独立 Python Agent，完...",
+    "full_content": "📖 项目简介 SmartCall 是一套基于 AI 大模型 + Asterisk 通信引擎 + 实时音频链路构建的新一代开源 AI 语音通话框架。 通话音频经 Asterisk AudioSocket 直达独立 Python Agent，完成 ASR → LLM → TTS 的全双工对话，Java 侧专注呼叫控制、会话编排与业务集成，同时支持端到端实时语音模型。 引入依赖、声明一个 Be...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-14",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504294",
+    "read_time": 1,
+    "id": "f6cc4428eac26978"
   },
   {
     "title": "习近平抵达迈阿密",
