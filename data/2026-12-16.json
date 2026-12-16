@@ -1,5 +1,17 @@
 [
   {
+    "title": "Advancing the Model Hardware Standard with Arm",
+    "summary": "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to...",
+    "full_content": "<div class=\"\"><article class=\"EaEYjq_Article\"><span hidden=\"\"></span><div class=\"f4L05W_Bar\"><div class=\"otSNYa_Accordion\"><div class=\"otSNYa_Item\"></div></div></div><div class=\"EaEYjq_ContentWrapper\"><div class=\"PA4F1q_body\"><p class=\"PA4F1q_reading-column post-text\">For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the <a href=\"https://www.anthropic.com/news/model-hardware-standard-research-preview\">Model Hardware Standard</a> (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as they adopt MHS.</p><h2 class=\"tOQyXa_headline-4 PA4F1q_reading-column post-heading\" id=\"making-physical-devices-accessible-to-ai-agents\">Making physical devices accessible to AI agents</h2><p class=\"PA4F1q_reading-column post-text\">MHS, currently in research preview, lets agents control different devices from a single interface, with safety limits set for each device. Companies across the life sciences, advanced manufacturing, robotics, aerospace, and more use it to let AI agents connect to and operate their equipment.</p><p class=\"PA4F1q_reading-column post-text\">Arm has helped take MHS from single devices to large fleets, so authorized agents can find and operate many devices across a network. On a factory floor, for instance, an agent can coordinate robots and cameras from different manufacturers. Arm’s work also extends to devices with limited memory and power. For example, MHS can run on the chip inside a temperature sensor so an agent can take readings without needing a separat…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-16",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "read_time": 10,
+    "id": "3eb3cb7f6a65e182"
+  },
+  {
     "title": "习近平同特朗普举行会晤",
     "summary": "习近平同特朗普举行会晤",
     "full_content": "习近平同特朗普举行会晤<br />",
@@ -264,6 +276,18 @@
     "id": "2698f34517175847"
   },
   {
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing ale...",
+    "full_content": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-16",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "read_time": 1,
+    "id": "991797d075e8dace"
+  },
+  {
     "title": "AI写前端代码，如何核验收代码？",
     "summary": "让 AI 生成，本地跑起来，看看页面有没报错，再让 AI 自己测试一遍。那如果 AI 写的远程组件加载后全局样式污染，就页面更新后动态资源四零四百屏，用户快速切换筛选导致就响应覆盖新意外，你怎么验收？",
     "full_content": "<p>让 AI 生成，本地跑起来，看看页面有没报错，再让 AI 自己测试一遍。那如果 AI 写的远程组件加载后全局样式污染，就页面更新后动态资源四零四百屏，用户快速切换筛选导致就响应覆盖新意外，你怎么验收？</p>",
@@ -526,6 +550,18 @@
     "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%E5%8F%B0%E7%8B%AC%E9%81%AD%E5%BD%93%E5%A4%B4%E6%9A%B4%E5%87%BB",
     "read_time": 1,
     "id": "18bf686a715576d9"
+  },
+  {
+    "title": "静态 UI 已死：把这 13 个动效仓库交给你的智能体",
+    "summary": "一、先看全貌：13 个仓库速览（按 star 排序） # 项目 Star（12-16） 创建 一句话定位 官网 1 juliangarnier/anime 75,918 2016-03-13 轻量 J",
+    "full_content": "一、先看全貌：13 个仓库速览（按 star 排序） # 项目 Star（12-16） 创建 一句话定位 官网 1 juliangarnier/anime 75,918 2016-03-13 轻量 J",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-16",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7719736821845704745",
+    "read_time": 1,
+    "id": "4a818446d318e83c"
   },
   {
     "title": "复仇者联盟5",
