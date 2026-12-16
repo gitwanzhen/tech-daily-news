@@ -1,5 +1,29 @@
 [
   {
+    "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+    "summary": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an...",
+    "full_content": "<div class=\"\"><article class=\"EaEYjq_Article\"><span hidden=\"\"></span><div class=\"f4L05W_Bar\"><div class=\"otSNYa_Accordion\"><div class=\"otSNYa_Item\"></div></div></div><div class=\"EaEYjq_ContentWrapper\"><div class=\"PA4F1q_body\"><p class=\"PA4F1q_reading-column post-text\"><em>In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as early as possible</em>.</p><p class=\"PA4F1q_reading-column post-text\"><em>The <a href=\"https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia#gtg-23003-deceptive-recruitment-as-a-service\">report below</a> focuses on how Claude was used in the operation, and includes a section contributed by Meta about how the actors used its platforms and how Meta responded. OpenAI has published <a href=\"https://oai.link/disrupting-deceptive-war-recruitment-russia\" id=\"base-ui-_R_3s84rninpfiv9kcnnb_\">its own report</a> detailing the activity it found and disrupted</em>.</p><h2 class=\"tOQyXa_headline-4 PA4F1q_reading-column post-heading\" id=\"overview-of-the-operation\">Overview of the operation</h2><p class=\"PA4F1q_reading-column post-text\">In September 2026, Anthropic’s automated systems flagged an account for violating our usage policy. We banned the account, which had been active for about three and a half months. When our Threat Intelligence team investigated further, they found that it was o…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-15",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "read_time": 9,
+    "id": "0c48c9dde8e45197"
+  },
+  {
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+    "summary": "As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe...",
+    "full_content": "<div class=\"\"><article class=\"EaEYjq_Article\"><span hidden=\"\"></span><div class=\"f4L05W_Bar\"><div class=\"otSNYa_Accordion\"><div class=\"otSNYa_Item\"></div></div></div><div class=\"EaEYjq_ContentWrapper\"><div class=\"PA4F1q_body\"><p class=\"PA4F1q_reading-column post-text\">As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe. In June, our <a href=\"https://www.anthropic.com/policy-on-the-ai-exponential\">policy framework</a> called for mandatory independent evaluation of frontier models, and in September, our CEO Dario Amodei built on this by <a href=\"https://darioamodei.com/post/we-must-pace-the-frontier\" id=\"base-ui-_R_ug2rninpfiv9kcnnb_\">urging developers</a> to embed evaluators inside their companies with access similar to that of internal safety staff. We have since <a href=\"https://www.anthropic.com/news/an-update-on-independent-evaluators\">embedded a team from METR</a> at Anthropic and are expanding our work with other independent evaluators as well. We believe embedded evaluation <a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\" id=\"base-ui-_R_v02rninpfiv9kcnnb_\">should be required</a> across the industry, and we urge policymakers to pass such laws in 2027.</p><p class=\"PA4F1q_reading-column post-text\">The most capable AI models could pose serious risks to global security and safety if they are not trained, secured, and deployed with adequate risk mitigations. Right now, only a handful of companies, including Anthropic, are building these models, and governments have limited visibility into how well those companies are managing those risks. Giving ongoing, embedded access to outside evaluators, also known as independent verification organizations (IVOs), can help governments stay…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-15",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "read_time": 9,
+    "id": "74c8e2e86d909e09"
+  },
+  {
     "title": "中美元首海湖庄园再相聚",
     "summary": "中美元首海湖庄园再相聚",
     "full_content": "中美元首海湖庄园再相聚<br /><img src=\"http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png\" />",
@@ -156,6 +180,30 @@
     "id": "6ed95464f4605b40"
   },
   {
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI an...",
+    "full_content": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-15",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "read_time": 1,
+    "id": "59b3a083abc81ee6"
+  },
+  {
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk chang...",
+    "full_content": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-15",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "read_time": 1,
+    "id": "d059abd9c04996e4"
+  },
+  {
     "title": "「豆包手机」系统级智能体服务已下线",
     "summary": "12 月 14 日晚 22 点，豆包手机助手下线了系统级智能体服务。涉及努比亚 M153 和 NaviX Ultra 两款机型。两款机上的豆包 App 和语音助手还能正常用，下线的只是「替用户操作手机」那部分。 这件事的标志性在于，被下线的...",
     "full_content": "12 月 14 日晚 22 点，豆包手机助手下线了系统级智能体服务。涉及努比亚 M153 和 NaviX Ultra 两款机型。两款机上的豆包 App 和语音助手还能正常用，下线的只是「替用户操作手机」那部分。 这件事的标志性在于，被下线的是产品最大的卖点。 2025 年 12 月 1 日，字节跳动发布豆包手机助手技术预览版，和中兴合作推出工程...",
@@ -190,6 +238,18 @@
     "url": "https://www.oschina.net/news/504300",
     "read_time": 1,
     "id": "9673da14cb3c0dd7"
+  },
+  {
+    "title": "OpenAI 推出 Skydive：用语音实时操控电脑、反应速度比之前快 17 倍",
+    "summary": "OpenAI 宣布推出名为 Skydive 的全新 AI 交互助手，用户只需通过语音发出指令，就能让 ChatGPT 代替自己实时操作电脑。 先简单介绍一下 Skydive，它是 OpenAI 为 Mac 版 ChatGPT 桌面应用新增的...",
+    "full_content": "OpenAI 宣布推出名为 Skydive 的全新 AI 交互助手，用户只需通过语音发出指令，就能让 ChatGPT 代替自己实时操作电脑。 先简单介绍一下 Skydive，它是 OpenAI 为 Mac 版 ChatGPT 桌面应用新增的功能，不是独立软件。你对着它说话或者打字，它就去操作你的电脑——移动鼠标、点按钮、敲键盘、在应用之间来回切换。整个过程...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-15",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504313/openai-skydive",
+    "read_time": 1,
+    "id": "7792e75593e63d0b"
   },
   {
     "title": "习近平出席G20峰会",
