@@ -1,5 +1,17 @@
 [
   {
+    "title": "Introducing Claude Conjectures",
+    "summary": "…",
+    "full_content": "<article class=\"bg-default\"><span hidden=\"\"></span><section class=\"qft7Yq_root\"><div class=\"qft7Yq_ground theme-black\"><div class=\"CZ6E-a_root\"><div class=\"YRnoRW_root\"><div class=\"YRnoRW_artwork\"></div><button class=\"f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-secondary f9ZZrG_size-medium f9ZZrG_icon-format-icon-only YRnoRW_pause Dg4lqa_button\" type=\"button\"><span class=\"Dg4lqa_window\"><span class=\"Dg4lqa_strip\"><svg fill=\"none\" height=\"24\" viewBox=\"0 0 24 24\" width=\"24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 4.33116C3.0003 2.60537 4.86348 1.52222 6.36328 2.37609L19.832 10.046C21.3475 10.909 21.3474 13.0931 19.832 13.9562L6.36328 21.6261C4.86341 22.4801 3.00017 21.3969 3 19.671V4.33116ZM5.62109 3.6798C5.12124 3.39522 4.5003 3.75606 4.5 4.33116V19.671C4.50017 20.2462 5.12118 20.607 5.62109 20.3224L19.0898 12.6525C19.5947 12.3647 19.5948 11.6374 19.0898 11.3497L5.62109 3.6798Z\" fill=\"currentColor\"></path></svg><svg fill=\"none\" height=\"24\" viewBox=\"0 0 24 24\" width=\"24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9 3C9.9665 3 10.75 3.7835 10.75 4.75V19.25C10.75 20.2165 9.9665 21 9 21H4.75C3.7835 21 3 20.2165 3 19.25V4.75C3 3.7835 3.7835 3 4.75 3H9ZM19.25 3C20.2165 3 21 3.7835 21 4.75V19.25C21 20.2165 20.2165 21 19.25 21H15C14.0335 21 13.25 20.2165 13.25 19.25V4.75C13.25 3.7835 14.0335 3 15 3H19.25ZM4.75 4.5C4.61193 4.5 4.5 4.61193 4.5 4.75V19.25C4.5 19.3881 4.61193 19.5 4.75 19.5H9C9.13807 19.5 9.25 19.3881 9.25 19.25V4.75C9.25 4.61193 9.13807 4.5 9 4.5H4.75ZM15 4.5C14.8619 4.5 14.75 4.61193 14.75 4.75V19.25C14.75 19.3881 14.8619 19.5 15 19.5H19.25C19.3881 19.5 19.5 19.3881 19.5 19.25V4.75C19.5 4.61193 19.3881 4.5 19.25 4.5H15Z\" fill=\"currentColor\"></path></svg></span></span></button></div><div class=\"CZ6E-a_copy\"><div class=\"CZ6E-a_panel\">…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-17",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/conjectures",
+    "read_time": 9,
+    "id": "2a5f7e9909c80c5f"
+  },
+  {
     "title": "剧版哈利波特预告万字解析",
     "summary": "剧版哈利波特预告万字解析",
     "full_content": "剧版哈利波特预告万字解析<br /><img src=\"http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png\" />",
@@ -262,6 +274,18 @@
     "url": "https://search.bilibili.com/all?keyword=%E6%AF%81%E7%81%AD%E5%8D%9A%E5%A3%AB+%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BD%A0%E8%A6%81%E9%AA%97%E6%88%91&from_source=webtop_search",
     "read_time": 1,
     "id": "a3187ba200722917"
+  },
+  {
+    "title": "Mistral 5. Nano and Flash",
+    "summary": "Introducing the NemoChonksWorth the weight.We are announcing the preview of the Mistral 5 family of models, very officia...",
+    "full_content": "<div class=\"relative lg:px-6 mx-auto w-full max-w-322 lg:flex lg:gap-10\"><div class=\"flex flex-col gap-4 lg:gap-10 w-full min-w-0 px-4 py-4 lg:px-0 lg:py-10 pt-6\"><section class=\"relative w-full\"><h2 class=\"text-h2 font-mistral text-current mb-5 pb-5 border-b border-border-primary not-first:mt-16\"><strong>Introducing the NemoChonks</strong></h2><p class=\"text-body-large text-text-primary mb-10\">Worth the weight.</p><p class=\"text-body-large text-text-primary mb-10\">We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks. <strong>Mistral 5 Nano </strong>and <strong>Mistral 5 Flash</strong> are pound-for-pound (weight-for-weight?) the best open models ever released. They were developed in close partnership with NVIDIA and the Nemotron Coalition.&nbsp;</p><p class=\"text-body-large text-text-primary mb-10\"></p><p class=\"text-body-large text-text-primary mb-10\">Mistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model at 95B parameters (7B active). Nano delivers more intelligence per dollar than any open model today, available for you to run on a single NVIDIA Hopper GPU, or <a class=\"underline font-semibold\" href=\"https://console.mistral.ai/\" rel=\"noopener noreferrer\" target=\"_blank\">consume via our API</a>. Nano also performs exceptionally well in agentic cyber defense and vulnerability patching tests while exhibiting the industry’s highest refusal rates for malicious tasks. Three years ago Mistral 7B proved that a small model could punch well above its weight; Nano is its proud heir.</p><p class=\"text-body-large text-text-primary mb-10\"></p><p class=\"text-body-large text-text-primary mb-10\">Mistral 5 Flash is even smarter and matches the performance of the latest models from DeepSeek…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-17",
+    "source": "Mistral AI",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "read_time": 9,
+    "id": "042321c8f6949bc5"
   },
   {
     "title": "PerfectTed is making AI everyone’s advantage",
