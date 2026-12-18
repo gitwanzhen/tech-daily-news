@@ -420,6 +420,42 @@
     "id": "74d9d3042ad3b616"
   },
   {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and ...",
+    "full_content": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-18",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "read_time": 1,
+    "id": "f001ab0ca8b9d539"
+  },
+  {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and respo...",
+    "full_content": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-18",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "read_time": 1,
+    "id": "e451cf9264914a20"
+  },
+  {
+    "title": "Market beyond your means",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new ...",
+    "full_content": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-18",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "read_time": 1,
+    "id": "ec98f1bb126a62e8"
+  },
+  {
     "title": "怎么搭建一个可以有效识别大模型生成答案的全链路监测工具？",
     "summary": "我需要一个能监测大模型（比如豆包）的算法监测代码 请问怎么搭建这个结构，需要了解从改写到生成答案决定排序的全链路 比如某个品牌的权重分如何计算出来的  分别是哪些地方计算出来的 理由和依据是什么？用AI工具写过本地代码监测 无法计算出某个品...",
     "full_content": "<p>我需要一个能监测大模型（比如豆包）的算法监测代码 请问怎么搭建这个结构，需要了解从改写到生成答案决定排序的全链路 比如某个品牌的权重分如何计算出来的  分别是哪些地方计算出来的 理由和依据是什么？</p><p>用AI工具写过本地代码监测 无法计算出某个品牌的权重分与语义情况</p>",
