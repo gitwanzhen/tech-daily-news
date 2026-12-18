@@ -456,6 +456,18 @@
     "id": "ec98f1bb126a62e8"
   },
   {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how of...",
+    "full_content": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-18",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "read_time": 1,
+    "id": "eb26097c61131d9d"
+  },
+  {
     "title": "怎么搭建一个可以有效识别大模型生成答案的全链路监测工具？",
     "summary": "我需要一个能监测大模型（比如豆包）的算法监测代码 请问怎么搭建这个结构，需要了解从改写到生成答案决定排序的全链路 比如某个品牌的权重分如何计算出来的  分别是哪些地方计算出来的 理由和依据是什么？用AI工具写过本地代码监测 无法计算出某个品...",
     "full_content": "<p>我需要一个能监测大模型（比如豆包）的算法监测代码 请问怎么搭建这个结构，需要了解从改写到生成答案决定排序的全链路 比如某个品牌的权重分如何计算出来的  分别是哪些地方计算出来的 理由和依据是什么？</p><p>用AI工具写过本地代码监测 无法计算出某个品牌的权重分与语义情况</p>",
@@ -1018,5 +1030,41 @@
     "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9C%8B%E5%88%B0%E8%8A%B1%E8%8A%B1%E9%80%89%E9%9D%92%E7%A8%9A%E7%9A%84%E8%A1%A8%E6%83%85",
     "read_time": 1,
     "id": "1dd48b73bdf5d7ac"
+  },
+  {
+    "title": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈",
+    "summary": "我用 Three.js 做了一趟可以随时停下来的太阳系导览。试着把土星环转成一条细线，听听风声怎么追着加载光点跑，再到小行星带猜一猜，飞船得躲开多少块石头。",
+    "full_content": "我用 Three.js 做了一趟可以随时停下来的太阳系导览。试着把土星环转成一条细线，听听风声怎么追着加载光点跑，再到小行星带猜一猜，飞船得躲开多少块石头。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-18",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7720476973432733736",
+    "read_time": 1,
+    "id": "b165b29a951e8ec9"
+  },
+  {
+    "title": "Skydive：把智能体带入实时语音时代，背后的原理是什么？",
+    "summary": "现在，能让 AI 操作电脑的智能体已经不止一个。 打开软件、点击按钮、填写表格，这些能力本身并",
+    "full_content": "现在，能让 AI 操作电脑的智能体已经不止一个。 打开软件、点击按钮、填写表格，这些能力本身并",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-18",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7720484966560579593",
+    "read_time": 1,
+    "id": "8b2e79bcb5e706e0"
+  },
+  {
+    "title": "不预测下一个词：JEPA 全景拆解，从 I-JEPA 到 H-JEPA",
+    "summary": "从 2022 年 62 页立场论文到 2026 年 H-JEPA 开源，系统拆解 JEPA 的预测对象、三网络架构、表征坍塌四代解法，以及它与 LLM 的路线之争和三条检验标准。",
+    "full_content": "从 2022 年 62 页立场论文到 2026 年 H-JEPA 开源，系统拆解 JEPA 的预测对象、三网络架构、表征坍塌四代解法，以及它与 LLM 的路线之争和三条检验标准。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-18",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7720444547286056975",
+    "read_time": 1,
+    "id": "d20e7edc76a5c74e"
   }
 ]
