@@ -946,5 +946,53 @@
     "url": "https://juejin.cn/post/7720867852487524378",
     "read_time": 1,
     "id": "970bfbff9efd6bae"
+  },
+  {
+    "title": "本地搭建文生图环境：一套引擎跑三个模型",
+    "summary": "不用装 Python，也不用配 ComfyUI。用 stable-diffusion.cpp，把下载好的文件摆好位置，就能在本机出图。这篇记录完整搭建过程：下载、组装、命令行出图、Web 界面出图、L",
+    "full_content": "不用装 Python，也不用配 ComfyUI。用 stable-diffusion.cpp，把下载好的文件摆好位置，就能在本机出图。这篇记录完整搭建过程：下载、组装、命令行出图、Web 界面出图、L",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-19",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7720577043796951094",
+    "read_time": 1,
+    "id": "ad3dfe1773effb6c"
+  },
+  {
+    "title": "手撕完 Transformer 就能训 GPT 了？我踩完过拟合、扩数据、消融的坑给你看",
+    "summary": "咱们把 RoPE、RMSNorm、SwiGLU、多头注意力（带 GQA）和 KV Cache 这些零件一个个手搓了出来。这一篇先把它们拼成一个手搓版 MiniGPT，然后搬上 4090 显卡训练",
+    "full_content": "咱们把 RoPE、RMSNorm、SwiGLU、多头注意力（带 GQA）和 KV Cache 这些零件一个个手搓了出来。这一篇先把它们拼成一个手搓版 MiniGPT，然后搬上 4090 显卡训练",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-19",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7720654631596294179",
+    "read_time": 1,
+    "id": "ea30b53b37e3fc43"
+  },
+  {
+    "title": "从 0 到 1 搭建自己的 Coding Agent（四）：模型与 Provider，流式、前缀缓存与无状态请求",
+    "summary": "流式返回里两个 read_file 的参数交错到达，该执行哪个？流尾报错时用量算不算？这篇讲 Provider 这层：按调用 ID 组装参数，整次正常结束才交付候选，再谈前缀缓存和按 ID 接回结果。",
+    "full_content": "流式返回里两个 read_file 的参数交错到达，该执行哪个？流尾报错时用量算不算？这篇讲 Provider 这层：按调用 ID 组装参数，整次正常结束才交付候选，再谈前缀缓存和按 ID 接回结果。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-19",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7720599369592225843",
+    "read_time": 1,
+    "id": "8efc3eece7658220"
+  },
+  {
+    "title": "当 Agent 学会自己搜索，RAG 和知识图谱还有多大价值？",
+    "summary": "在十万个 Python 函数和三万多篇论文中，我比较了关键词、向量和图谱检索，观察 Agent 怎样从搜索结果中提取新线索，以及这些工具对最终答案和调查成本的影响。",
+    "full_content": "在十万个 Python 函数和三万多篇论文中，我比较了关键词、向量和图谱检索，观察 Agent 怎样从搜索结果中提取新线索，以及这些工具对最终答案和调查成本的影响。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-19",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7720539940791255078",
+    "read_time": 1,
+    "id": "56ad5b7ce06ab2d0"
   }
 ]
