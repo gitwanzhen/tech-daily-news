@@ -1,5 +1,17 @@
 [
   {
+    "title": "Expanding our safeguards on AI research",
+    "summary": "By Sam McCandlish, Co-Founder and Responsible Scaling Officer OverviewWe’re expanding safeguards on the use of Claude fo...",
+    "full_content": "<div class=\"\"><article class=\"EaEYjq_Article\"><span hidden=\"\"></span><div class=\"EaEYjq_ContentWrapper\"><div class=\"PA4F1q_body\"><p class=\"PA4F1q_reading-column post-text\"><em>By Sam McCandlish, Co-Founder and Responsible Scaling Officer</em> </p><h3 class=\"tOQyXa_headline-5 PA4F1q_reading-column post-section\" id=\"overview\">Overview</h3><p class=\"PA4F1q_reading-column post-text\">We’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.</p><p class=\"PA4F1q_reading-column post-text\">We aren’t blocking all AI research. Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren’t targeted. But the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training. Any blocks will be visible to the user, and when they’re applied, users can continue blocked work on an earlier Claude model.</p><p class=\"PA4F1q_reading-column post-text\">AI is becoming better at finding algorithms that make AI more powerful. When such algorithms are discovered, they’re hard to keep under wraps. I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control. I also don’t want Claude to help authoritarian governments such as China’s close the ga…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-18",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "read_time": 10,
+    "id": "1abea68a9dccdf2f"
+  },
+  {
     "title": "羊年春晚吉祥物发布",
     "summary": "羊年春晚吉祥物发布",
     "full_content": "羊年春晚吉祥物发布<br /><img src=\"http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png\" />",
@@ -466,6 +478,42 @@
     "url": "https://openai.com/index/human-oversight-of-ai-research",
     "read_time": 1,
     "id": "eb26097c61131d9d"
+  },
+  {
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become ...",
+    "full_content": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-18",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "read_time": 1,
+    "id": "b7d2f28eb24a0ed8"
+  },
+  {
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users a...",
+    "full_content": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-18",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "read_time": 1,
+    "id": "6bf880564f5637c8"
+  },
+  {
+    "title": "From better models to faster inference with Etched",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of ...",
+    "full_content": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-18",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "read_time": 1,
+    "id": "a196383d758c8149"
   },
   {
     "title": "怎么搭建一个可以有效识别大模型生成答案的全链路监测工具？",
