@@ -336,6 +336,18 @@
     "id": "68d36b80d9db9090"
   },
   {
+    "title": "agent开发？",
+    "summary": "ai agent开发现在主流是用什么技术栈呢Python，langchain？",
+    "full_content": "<p>ai agent开发现在主流是用什么技术栈呢</p><p>Python，langchain？</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-20",
+    "source": "SegmentFault",
+    "url": "https://segmentfault.com/q/1010000048474028",
+    "read_time": 1,
+    "id": "0469152c3baa2f0d"
+  },
+  {
     "title": "XXL-AI v2.1.0 发布｜AI应用开发平台（多模态支持、性能增强、工具整合/Token压缩）",
     "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【多模态】模型会话支持图片：模型会话需要传递文件给LLM时，当会话模型支持多模态时，图片直接传递给LLM处理；其他情况下仅传递给LLM的相关文件路径，LLM借助工具处理； 2、...",
     "full_content": "Release Notes 【本地版（Desk 桌面端）】 1、【多模态】模型会话支持图片：模型会话需要传递文件给LLM时，当会话模型支持多模态时，图片直接传递给LLM处理；其他情况下仅传递给LLM的相关文件路径，LLM借助工具处理； 2、【性能】会话性能强化： 会话数据加载优化，进入会话仅查询加载正文数据，展开会话过程时异步加载步...",
