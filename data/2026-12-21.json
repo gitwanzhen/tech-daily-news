@@ -1,5 +1,29 @@
 [
   {
+    "title": "Updating Claude’s constitution",
+    "summary": "Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aim...",
+    "full_content": "<div class=\"\"><article class=\"EaEYjq_Article\"><span hidden=\"\"></span><div class=\"f4L05W_Bar\"><div class=\"otSNYa_Accordion\"><div class=\"otSNYa_Item\"></div></div></div><div class=\"EaEYjq_ContentWrapper\"><div class=\"PA4F1q_body\"><p class=\"PA4F1q_reading-column post-text\">Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</p><p class=\"PA4F1q_reading-column post-text\">Claude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may not always check. This makes Claude’s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out these standards and explains our reasoning.</p><p class=\"PA4F1q_reading-column post-text\">The <a href=\"https://www.anthropic.com/constitution\">new version</a> (v2) is broadly similar in content and approach to the <a href=\"https://www.anthropic.com/constitution/v1\">version we released in January 2026</a> (v1), and the updates don’t imply significant changes to Claude’s everyday behavior. Rather, most of the edits are aimed at refining and clarifying the document, addressing some particular areas more explicitly (for example, how Claude should approach collaborative work with other AI agents), and making the constitution more coherent and robust as Claude’s capabilities grow.</p><p class=\"PA4F1q_reading-column post-text\"><em>We publish Claude’s constitution under a <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" id=\"base-ui-_R_7q8rninpfiv9kcnnb_\">Creative Commons CC0 1.0</a> license, meaning it can be freely used by anyone for any purpose without asking for per…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-21",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "read_time": 9,
+    "id": "088e362944d9782e"
+  },
+  {
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "summary": "Claude Opus 5.6 and Claude Sonnet 5.6Skip introScroll down01Introduction02Benchmarks03Working with the models04Safety…",
+    "full_content": "<span hidden=\"\"></span><div class=\"_34kOha_page theme-ivory\"><section class=\"Ktu9iq_hero _34kOha_hero\"><div class=\"stage\"><h1 class=\"names\" id=\"launch-hero-title\"><span class=\"name\"><span class=\"claude\"><span class=\"Uai8zq_letters\">Claude</span><span class=\"mark Uai8zq_mark\"></span></span> <span class=\"rest\">Opus 5.6</span></span><span class=\"sr\"> and </span><span class=\"name\"><span class=\"claude\"><span class=\"Uai8zq_letters\">Claude</span><span class=\"mark Uai8zq_mark\"></span></span> <span class=\"rest\">Sonnet 5.6</span></span></h1><button class=\"pill skip\" type=\"button\">Skip intro</button><button class=\"pill cue\" type=\"button\">Scroll down</button></div></section><div class=\"IH3uWG_root\"><div class=\"f4L05W_Start\"></div><div class=\"f4L05W_Bar\"><div class=\"otSNYa_Accordion\"><div class=\"otSNYa_Item\"></div></div></div><div class=\"IH3uWG_rail IH3uWG_toc-rail\"><div class=\"f4L05W_List IH3uWG_toc\"><nav class=\"F4VsqW_TableOfContentsDesktop\"><ul class=\"F4VsqW_List\"><li class=\"F4VsqW_Item\"><a class=\"\" href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#introduction\"><span class=\"F4VsqW_Number\">01</span><span class=\"F4VsqW_Text\">Introduction</span></a></li><li class=\"F4VsqW_Item\"><a class=\"\" href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#benchmarks\"><span class=\"F4VsqW_Number\">02</span><span class=\"F4VsqW_Text\">Benchmarks</span></a></li><li class=\"F4VsqW_Item\"><a class=\"\" href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#working-with-the-models\"><span class=\"F4VsqW_Number\">03</span><span class=\"F4VsqW_Text\">Working with the models</span></a></li><li class=\"F4VsqW_Item\"><a class=\"\" href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#safety\"><span class=\"F4VsqW_Number\">04</span><span class=\"F4VsqW_Text\">Safety</span></a></li>…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-21",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "read_time": 9,
+    "id": "0459a34573ae0071"
+  },
+  {
     "title": "AI版电锯人打雪仗动画",
     "summary": "AI版电锯人打雪仗动画",
     "full_content": "AI版电锯人打雪仗动画<br /><img src=\"http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png\" />",
@@ -322,6 +346,18 @@
     "url": "https://openai.com/index/next-generation-game-development",
     "read_time": 1,
     "id": "0b22b90d4ddf7cea"
+  },
+  {
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with ...",
+    "full_content": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "read_time": 1,
+    "id": "95749477a11e67d7"
   },
   {
     "title": "qOntology 开源本体工程平台 v1.1.7 版本更新：升级 AI 辅助建模能力，新增知识图谱抽取消息提醒",
