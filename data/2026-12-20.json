@@ -778,5 +778,29 @@
     "url": "https://juejin.cn/post/7720822665619341354",
     "read_time": 1,
     "id": "fadb0e27fcbe6136"
+  },
+  {
+    "title": "【轻量化复刻大模型 / π0.7】（2）项目总体架构",
+    "summary": "【轻量化复刻大模型 / π0.7】（2）项目总体架构 0x00 概要 0x01 总体架构（本项目 CPU 简化版） 1.1 基础架构（组件清单与职责） 1.2 数据流程（训练） 1.3 数据流程（推理",
+    "full_content": "【轻量化复刻大模型 / π0.7】（2）项目总体架构 0x00 概要 0x01 总体架构（本项目 CPU 简化版） 1.1 基础架构（组件清单与职责） 1.2 数据流程（训练） 1.3 数据流程（推理",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-20",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7720932809658581030",
+    "read_time": 1,
+    "id": "07a4dd9967b4e6a3"
+  },
+  {
+    "title": "AI 时代，我为什么用 cj-tauri 开发开源鸿蒙PC 应用",
+    "summary": "AI 时代，如何用 cj-tauri 高效开发桌面应用，本文素材来自我的两份公开材料：博客《AI 时代，我为什么推荐用 cj-tauri 开发桌面应用》与直播分享《AI 时代，用 cj-tauri 开",
+    "full_content": "AI 时代，如何用 cj-tauri 高效开发桌面应用，本文素材来自我的两份公开材料：博客《AI 时代，我为什么推荐用 cj-tauri 开发桌面应用》与直播分享《AI 时代，用 cj-tauri 开",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-20",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7721022040555569203",
+    "read_time": 1,
+    "id": "072a6cd87053c368"
   }
 ]
