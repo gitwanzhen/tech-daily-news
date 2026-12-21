@@ -288,6 +288,42 @@
     "id": "f81c5b94a436186e"
   },
   {
+    "title": "Introducing OpenAI Voyager",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to so...",
+    "full_content": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/voyager",
+    "read_time": 1,
+    "id": "6ec55bfb4cfd286e"
+  },
+  {
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulati...",
+    "full_content": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "read_time": 1,
+    "id": "da1f23461aa4016a"
+  },
+  {
+    "title": "The next generation of game development",
+    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town fr...",
+    "full_content": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "read_time": 1,
+    "id": "0b22b90d4ddf7cea"
+  },
+  {
     "title": "qOntology 开源本体工程平台 v1.1.7 版本更新：升级 AI 辅助建模能力，新增知识图谱抽取消息提醒",
     "summary": "qOntology 本体工程平台 v1.1.7 正式发布。 本次版本围绕 AI 辅助建模、智能问答和项目版本管理进行优化升级，完善属性映射与模型采纳流程，增强业务意图识别和多条件查询能力，进一步提升平台核心功能的完整性与使用体验。 仓库入口...",
     "full_content": "qOntology 本体工程平台 v1.1.7 正式发布。 本次版本围绕 AI 辅助建模、智能问答和项目版本管理进行优化升级，完善属性映射与模型采纳流程，增强业务意图识别和多条件查询能力，进一步提升平台核心功能的完整性与使用体验。 仓库入口：https://gitee.com/qiantongtech/qOntology 01 AI 辅助建模：优化属性映射，完善模型...",
@@ -322,6 +358,42 @@
     "url": "https://www.oschina.net/news/504417",
     "read_time": 1,
     "id": "b94eeb0d0c1aa7af"
+  },
+  {
+    "title": "GPT-Live-1.2 上线：支持全双工视频，能同时听、说、看的全新语音模型",
+    "summary": "上一代语音模型做到的是「边听边说」，GPT-Live-1.2 把这件事升级到了「边听、边说、边看」——摄像头一直开着，GPT 边看你边回答。 12 月 18 日，OpenAI 发布 GPT-Live-1.2。它在 GPT-Live-1 的全...",
+    "full_content": "上一代语音模型做到的是「边听边说」，GPT-Live-1.2 把这件事升级到了「边听、边说、边看」——摄像头一直开着，GPT 边看你边回答。 12 月 18 日，OpenAI 发布 GPT-Live-1.2。它在 GPT-Live-1 的全双工音频架构上增加了原生实时视频：对话过程中，模型持续处理来自摄像头或共享屏幕的语音和视频帧，同时判断什么时候该开...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-21",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504439/openai-gpt-live-1-2",
+    "read_time": 1,
+    "id": "d0a88b1d30081b7e"
+  },
+  {
+    "title": "Apache Doris 4.2 正式发布：全面增强 AI 搜索、Agent 可观测性与湖仓分析能力",
+    "summary": "Apache Doris 4.2.0 正式发布。面向 AI 搜索、Agent 可观测性、多模态湖仓与实时分析场景，Apache Doris 4.2 进一步拓展统一 SQL 引擎的能力边界。 新版本集成 Lance 数据访问与搜索能力，支持在...",
+    "full_content": "Apache Doris 4.2.0 正式发布。面向 AI 搜索、Agent 可观测性、多模态湖仓与实时分析场景，Apache Doris 4.2 进一步拓展统一 SQL 引擎的能力边界。 新版本集成 Lance 数据访问与搜索能力，支持在多模态数据湖上灵活开展向量搜索、全文搜索与即席分析；引入 S3 原生倒排索引 SNII，提升海量 Agent 日志的检索效率，降低长...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-21",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504437",
+    "read_time": 1,
+    "id": "d55497757d76fb57"
+  },
+  {
+    "title": "Claude 提出了数万条生物学猜想，Anthropic 悬赏一亿美元征集验证",
+    "summary": "三颗一组，是生物学最基础的规则之一 ——DNA 上的三个字母编码一个氨基酸，这就是遗传密码。现在有人提出，可能有生物在读八个字母一组的编码。 提出这个的不是某个生物学家，是一群 Claude agent。它被列在 Anthropic 12 ...",
+    "full_content": "三颗一组，是生物学最基础的规则之一 ——DNA 上的三个字母编码一个氨基酸，这就是遗传密码。现在有人提出，可能有生物在读八个字母一组的编码。 提出这个的不是某个生物学家，是一群 Claude agent。它被列在 Anthropic 12 月 17 日发布的一份公开目录里，叫 Claude Conjectures。目录中几百条类似的推测，全部来自 AI 对...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-21",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504432/anthropic-conjectures",
+    "read_time": 1,
+    "id": "d1ceb01dd90d3e82"
   },
   {
     "title": "一个负责任大国自信站在世界舞台中央",
