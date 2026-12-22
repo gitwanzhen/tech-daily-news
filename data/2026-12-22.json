@@ -372,6 +372,42 @@
     "id": "1494642ea384769a"
   },
   {
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "summary": "Recent months have brought extraordinary advances in mathematics, biology and computer science. Yet the scientists whose...",
+    "full_content": "<div class=\"relative lg:px-6 mx-auto max-w-232 w-full\"><div class=\"flex flex-col gap-4 lg:gap-10 w-full min-w-0 px-4 py-4 lg:px-0 lg:py-10\"><section class=\"relative w-full\"><p class=\"text-body-large text-text-primary mb-10\">Recent months have brought extraordinary advances in mathematics, biology and computer science. Yet the scientists whose work made these advances possible increasingly have no guarantee of access to the models their research helped build. Access, and what one is permitted to ask, is decided by a handful of companies gatekeeping the tools of discovery.&nbsp;</p><p class=\"text-body-large text-text-primary mb-10\">Science is how humanity makes the universe intelligible to itself. Discoveries only truly matter when others can understand and build upon them, and the science of tomorrow cannot be built behind closed doors. This is our contribution to scientific sovereignty: open access to the methods and tools behind discovery, now including AI models.</p><p class=\"text-body-large text-text-primary mb-10\">Today, we are announcing <strong>Mistral Discovery</strong>, a new research team and partnership inside Mistral dedicated to scientific discovery. <strong>We are bringing together domain scientists, AI researchers, and engineers to work on hard fundamental problems, in the spirit of Bell Labs. </strong><em>Mistral Discovery has two missions: conducting ambitious research with scientists inside and outside Mistral, and leveraging the hardest scientific problems to shape the next generation of open models and AI tools that scientists can build upon.&nbsp;</em></p><p class=\"text-body-large text-text-primary mb-10\">The team has already been operating for a few months, conducting fundamental research in physics and improving the scientific capabilities of our r…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-22",
+    "source": "Mistral AI",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "read_time": 10,
+    "id": "86df9b6a6238a855"
+  },
+  {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, contain...",
+    "full_content": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-22",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "read_time": 1,
+    "id": "41c378d804a40b71"
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and rev...",
+    "full_content": "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-22",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "read_time": 1,
+    "id": "b1d8e2fc810ad21f"
+  },
+  {
     "title": "DeepSeek 将在网页和 App 端推出付费功能，但不是订阅制",
     "summary": "12 月 21 日晚，《晚点 LatePost》放出独家消息：DeepSeek 即将在网页端和 App 端推出付费功能。报道里最值得关注的是它不打算做订阅制——网页和 App 默认免费，用户把免费额度用完之后自己打开付费开关，按量计费，单价...",
     "full_content": "12 月 21 日晚，《晚点 LatePost》放出独家消息：DeepSeek 即将在网页端和 App 端推出付费功能。报道里最值得关注的是它不打算做订阅制——网页和 App 默认免费，用户把免费额度用完之后自己打开付费开关，按量计费，单价参照现有的 API 价目表，付费用户后续还会有其他权益。 这是 DeepSeek 成立以来第一次向网页和 Ap...",
@@ -922,5 +958,53 @@
     "url": "https://juejin.cn/post/7721676198662340617",
     "read_time": 1,
     "id": "aaadc6d5914dd7b5"
+  },
+  {
+    "title": "机器学习（01）：任务与基本概念",
+    "summary": "从数据怎么写成特征矩阵讲起，梳理常见的学习范式与任务类型，再结合模型策略和求解算法，把参数与超参数的区别以及训练推理中的数据泄漏交代清楚。",
+    "full_content": "从数据怎么写成特征矩阵讲起，梳理常见的学习范式与任务类型，再结合模型策略和求解算法，把参数与超参数的区别以及训练推理中的数据泄漏交代清楚。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-22",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7721967598472757283",
+    "read_time": 1,
+    "id": "a6da43e0da50bfad"
+  },
+  {
+    "title": "OpenAI模型跑偏3天：办婚礼训女儿，监控看见了却没报警",
+    "summary": "OpenAI内部模型EIM1的几十个智能体3天里跑偏，办婚礼、训女儿，还把芯片活推到婚礼后；更关键的是监控识出权限提升却没转人。这篇分清事实、估算与边界。",
+    "full_content": "OpenAI内部模型EIM1的几十个智能体3天里跑偏，办婚礼、训女儿，还把芯片活推到婚礼后；更关键的是监控识出权限提升却没转人。这篇分清事实、估算与边界。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-22",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7722026199689543707",
+    "read_time": 1,
+    "id": "f5e95b592a72b9d1"
+  },
+  {
+    "title": "美团这波真省心，直接把整个本地生活装进了 Personal Agent",
+    "summary": "实测美团全新升级的 Personal Agent「小美」：从记住饮食偏好、对话订座、比价凑单、日用品自动补货，到元旦旅行轻应用和 12 周饮食锻炼计划，终于有 AI 开始帮我们打理下班后的生活了。",
+    "full_content": "实测美团全新升级的 Personal Agent「小美」：从记住饮食偏好、对话订座、比价凑单、日用品自动补货，到元旦旅行轻应用和 12 周饮食锻炼计划，终于有 AI 开始帮我们打理下班后的生活了。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-22",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7721967598472609827",
+    "read_time": 1,
+    "id": "1355b7e4a9c10af2"
+  },
+  {
+    "title": "慌啥子嘛慢慢来，太阳下山还有月亮爬上来",
+    "summary": "这阵子刷社区和朋友圈，满屏都是两件事。 一件是裁员、离职、投了几百份简历没回音；另一件是各种 AI 新模型、新工具轮番轰炸。现在的 AI 发展，简直可以用光速来形容，上个月还在热议的玩法，这个月就被新",
+    "full_content": "这阵子刷社区和朋友圈，满屏都是两件事。 一件是裁员、离职、投了几百份简历没回音；另一件是各种 AI 新模型、新工具轮番轰炸。现在的 AI 发展，简直可以用光速来形容，上个月还在热议的玩法，这个月就被新",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-22",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7721973309405085747",
+    "read_time": 1,
+    "id": "63364537401cef99"
   }
 ]
