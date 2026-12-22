@@ -24,6 +24,18 @@
     "id": "0459a34573ae0071"
   },
   {
+    "title": "Piloting a speed limit on AI self-improvement",
+    "summary": "IntroductionOn November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI. As a...",
+    "full_content": "<div class=\"\"><article class=\"EaEYjq_Article\"><span hidden=\"\"></span><div class=\"f4L05W_Bar\"><div class=\"otSNYa_Accordion\"><div class=\"otSNYa_Item\"></div></div></div><div class=\"EaEYjq_ContentWrapper\"><div class=\"PA4F1q_body\"><h2 class=\"tOQyXa_headline-4 PA4F1q_reading-column post-heading\" id=\"introduction\">Introduction</h2><p class=\"PA4F1q_reading-column post-text\">On November 30, we <a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\" id=\"base-ui-_R_7o4rninpfiv9kcnnb_\">announced</a> a small step toward a “speed limit” on using AI to build more advanced AI. As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research. We recently completed our first waiting period and are sharing what we learned.</p><p class=\"PA4F1q_reading-column post-text\">This pilot is part of a broader effort to keep humans in the loop as AI takes on more of its own development. The more capable AI models become at AI research and development, the faster they can build better models, creating a feedback loop called <a href=\"https://www.anthropic.com/institute/recursive-self-improvement\">recursive self-improvement</a>, or RSI. Left unchecked, this process could yield ever more capable models faster than humans can verify that they are safe. In time, it could enable AI to build new models entirely without human involvement or understanding.</p><p class=\"PA4F1q_reading-column post-text\">The faster each model follows the last, the less time there may be to catch problems. A flaw could pass unnoticed from one generation to the next, leaving us with systems that are at once more powerful and harder to correct or control. A waiting period creates deliberate space for human oversight as AI research speed…",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-21",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "read_time": 9,
+    "id": "aeed1f1b8b8ec1c3"
+  },
+  {
     "title": "AI版电锯人打雪仗动画",
     "summary": "AI版电锯人打雪仗动画",
     "full_content": "AI版电锯人打雪仗动画<br /><img src=\"http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png\" />",
@@ -358,6 +370,18 @@
     "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
     "read_time": 1,
     "id": "95749477a11e67d7"
+  },
+  {
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they me...",
+    "full_content": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "read_time": 1,
+    "id": "868e80f65a3f59f7"
   },
   {
     "title": "qOntology 开源本体工程平台 v1.1.7 版本更新：升级 AI 辅助建模能力，新增知识图谱抽取消息提醒",
