@@ -384,6 +384,18 @@
     "id": "84e64b8c45edc5d5"
   },
   {
+    "title": "Animating worlds",
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "full_content": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-23",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/animating-worlds",
+    "read_time": 1,
+    "id": "b8db9f7af6da9bd5"
+  },
+  {
     "title": "Google 承认 Gemini 3 掉队，用一年把 Agent 编程能力追了回来",
     "summary": "12 月 22 日 Google 官方博客放出一篇问答，受访者是 Google DeepMind 负责 Gemini 后训练的副总裁 Melvin Johnson。开篇第一个问题问的是「Google 是怎么以这样的速度和质量回到前沿 AI ...",
     "full_content": "12 月 22 日 Google 官方博客放出一篇问答，受访者是 Google DeepMind 负责 Gemini 后训练的副总裁 Melvin Johnson。开篇第一个问题问的是「Google 是怎么以这样的速度和质量回到前沿 AI 行列」，他的回答没有铺垫：一年前 Gemini 3 很强，但 agentic coding 起来之后，他们确实有明显缺口。 他的原话是：「与其对外界的...",
@@ -910,5 +922,17 @@
     "url": "https://juejin.cn/post/7722030568137359370",
     "read_time": 1,
     "id": "02df99327f5c9189"
+  },
+  {
+    "title": "Mistral 一天发了两样东西：$74.99 的 Max 档和一支「Bell Labs 式」的科学团队，我把两页公告对着读",
+    "summary": "12 月 22 日 Mistral 发了两样东西：$74.99 的 Vibe Max 档和 Discovery 科学团队。我把两页公告和 423 条 HN 评论对着读，附 4 条自查。",
+    "full_content": "12 月 22 日 Mistral 发了两样东西：$74.99 的 Vibe Max 档和 Discovery 科学团队。我把两页公告和 423 条 HN 评论对着读，附 4 条自查。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-23",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7722374273641840666",
+    "read_time": 1,
+    "id": "d74207690378c717"
   }
 ]
