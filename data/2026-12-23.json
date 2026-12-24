@@ -396,6 +396,18 @@
     "id": "b8db9f7af6da9bd5"
   },
   {
+    "title": "A Sonnet for Another Machine",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for ali...",
+    "full_content": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-23",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "read_time": 1,
+    "id": "77d701e99377f9e0"
+  },
+  {
     "title": "Google 承认 Gemini 3 掉队，用一年把 Agent 编程能力追了回来",
     "summary": "12 月 22 日 Google 官方博客放出一篇问答，受访者是 Google DeepMind 负责 Gemini 后训练的副总裁 Melvin Johnson。开篇第一个问题问的是「Google 是怎么以这样的速度和质量回到前沿 AI ...",
     "full_content": "12 月 22 日 Google 官方博客放出一篇问答，受访者是 Google DeepMind 负责 Gemini 后训练的副总裁 Melvin Johnson。开篇第一个问题问的是「Google 是怎么以这样的速度和质量回到前沿 AI 行列」，他的回答没有铺垫：一年前 Gemini 3 很强，但 agentic coding 起来之后，他们确实有明显缺口。 他的原话是：「与其对外界的...",
