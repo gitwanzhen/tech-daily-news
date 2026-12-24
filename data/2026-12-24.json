@@ -216,6 +216,18 @@
     "id": "78f23476d1aea151"
   },
   {
+    "title": "大家开发 Agent 时是怎么做 Eval 的？凭感觉、自己写脚本，还是用现成框架？",
+    "summary": "最近团队做了一个 Eval 工具，主要解决\"AI 工作流里每一步该用哪个模型\"这个问题。想听听大家觉得这个思路有没有价值，还是其实让 Claude 现写个脚本就够了。我们之前在做一些多步骤的 AI 工作流，不同环节对模型的要求不一样，全部用...",
+    "full_content": "<p>最近团队做了一个 Eval 工具，主要解决\"AI 工作流里每一步该用哪个模型\"这个问题。想听听大家觉得这个思路有没有价值，还是其实让 Claude 现写个脚本就够了。</p><p>我们之前在做一些多步骤的 AI 工作流，不同环节对模型的要求不一样，全部用最强的模型又有点贵。看网上的排行榜也没啥用，毕竟测的不是自己的业务场景。最开始我是直接让 Claude 写脚本测的，后来我们把这个过程做成了一个通用工具。</p><p>大概就是拿自己的数据跑不同的模型或者 Agent，可以重复跑几次，看看准确率、稳定性和成本。能用代码判断对错的就用代码，不行再考虑 LLM 打分。每个环节选完模型后，再把整个流程跑一遍，生成报告看看实际效果和成本。</p><p>但现在有个问题，我自己作为开发者，如果突然有个模型评测需求，第一反应可能还是让 Claude 给我写个脚本，而不是找一个专门的工具。而且评测最麻烦的其实是准备数据和确定怎么打分，跑模型反倒是最简单的部分。</p><p>所以想问问大家，平时做模型选型会专门做评测吗？是凭经验选、自己写脚本，还是会用现成的工具？</p><p>如果有一个这样的工具，你们会愿意用吗？如果要用，最在意的是什么？上手成本、数据不出本地、打分靠不靠谱，还是别的？或者觉得这类工具在现在的 AI 能力下已经没什么必要了？</p><p>官网：<a href=\"https://link.segmentfault.com/?enc=x0Rq7NcmyMvd3jDwargLZQ%3D%3D.vLt5yA0BPJC3NBA82F0Io23PaGs0g5Ew2cmZvFyumE4%3D\" rel=\"nofollow\">https://agent-eval.ai</a><br />GitHub：GitHub - 57blocks/agentic_evaluator · GitHub<br />安装： npm install @57block/agenteval</p>",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-24",
+    "source": "SegmentFault",
+    "url": "https://segmentfault.com/q/1010000048483505",
+    "read_time": 5,
+    "id": "545ab81a331ec87d"
+  },
+  {
     "title": "Claude Code 负责人：我们正在步入“软件奇点”时代",
     "summary": "Claude Code 负责人 Boris Cherny 近日发表文章《We are entering the software singularity》（我们正在步入软件奇点时代），分享他对当下所处的软件时代的思考。 对于软件奇点，Che...",
     "full_content": "Claude Code 负责人 Boris Cherny 近日发表文章《We are entering the software singularity》（我们正在步入软件奇点时代），分享他对当下所处的软件时代的思考。 对于软件奇点，Cherny 的定义为：开发软件速度超过规划软件速度的那个时刻。他强调这个说法的范围比 Kurzweil、Vinge 那套更狭义，不需要机器比人聪明，只...",
@@ -250,6 +262,18 @@
     "url": "https://www.oschina.net/news/504506",
     "read_time": 1,
     "id": "a83103050dd6472e"
+  },
+  {
+    "title": "phimint：Rust 写的终端 AI 编程 agent — v0.18.0 发布：精简优化工具、新增 --headless",
+    "summary": "phimint v0.18.0 已发布（2026-12-24）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版动了三件比较根子上的事：系统提...",
+    "full_content": "phimint v0.18.0 已发布（2026-12-24）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版动了三件比较根子上的事：系统提示词变成三档、由主模型来决定用哪一档；工具菜单从一长串收成四个器官；多了一个不下终端、跑完一轮就出结果的无头模式。 ...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-24",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504527",
+    "read_time": 1,
+    "id": "c7db861af093cc8e"
   },
   {
     "title": "程序员被AI烤到0.74",
@@ -598,5 +622,41 @@
     "url": "https://juejin.cn/post/7722465315921149987",
     "read_time": 1,
     "id": "edd86bbcc19b8692"
+  },
+  {
+    "title": "我给 AI 塞了整份代码库，它却把三条消息前的约束忘了",
+    "summary": "AI Coding 的质量瓶颈不是让 AI 写更多代码，而是最小上下文+可判定约束+人写验收。把整份代码库塞进上下文，关键约束会被埋进中间位置被模型遗忘。附 6 类症状对照表与上下文体检脚本。",
+    "full_content": "AI Coding 的质量瓶颈不是让 AI 写更多代码，而是最小上下文+可判定约束+人写验收。把整份代码库塞进上下文，关键约束会被埋进中间位置被模型遗忘。附 6 类症状对照表与上下文体检脚本。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-24",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7722742431655034906",
+    "read_time": 1,
+    "id": "9a1bb45b8ad7e69a"
+  },
+  {
+    "title": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
+    "summary": "Claude 5.6 起结构化输出可能永远不符合你的 schema：返 200、照计费、SDK 不重试。4 处必查，附一段现在就能跑的自测。",
+    "full_content": "Claude 5.6 起结构化输出可能永远不符合你的 schema：返 200、照计费、SDK 不重试。4 处必查，附一段现在就能跑的自测。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-24",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7722734622572003362",
+    "read_time": 1,
+    "id": "bae6284ab48d849d"
+  },
+  {
+    "title": "不接模型，我把 NVIDIA 开源的 computer-use agent 跑通了：它的安全控制全在模型外面",
+    "summary": "NOCA 一天涨了 2957 颗星。Lite 模式不接模型跑通：命令 57ms 回包，审计库每请求一行，password 字段自动 [redacted]，第二个会话直接被拒。安全控制全在模型外面。",
+    "full_content": "NOCA 一天涨了 2957 颗星。Lite 模式不接模型跑通：命令 57ms 回包，审计库每请求一行，password 字段自动 [redacted]，第二个会话直接被拒。安全控制全在模型外面。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-24",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7722734622571905058",
+    "read_time": 1,
+    "id": "9a34c3df4cb97791"
   }
 ]
