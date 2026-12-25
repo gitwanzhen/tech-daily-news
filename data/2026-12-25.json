@@ -756,6 +756,66 @@
     "id": "9819faba9b08cb5b"
   },
   {
+    "title": "DeepSeek-V4.1-Flash-1214，我的测评来了！",
+    "summary": "12 月 14 日，DeepSeek 推送 V4.1-Flash-1214，网页、App、API 同步更新，沿用原有接口、定价不变，MIT 协议开源权重同步放出。这次更新核心不是刷跑分，而是补齐「电脑",
+    "full_content": "12 月 14 日，DeepSeek 推送 V4.1-Flash-1214，网页、App、API 同步更新，沿用原有接口、定价不变，MIT 协议开源权重同步放出。这次更新核心不是刷跑分，而是补齐「电脑",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-25",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7723143070866243611",
+    "read_time": 1,
+    "id": "47ce9a1af0824d12"
+  },
+  {
+    "title": "技术总结|十分钟了解 Agent 驱动软件工程的20种模式",
+    "summary": "大家使用 AI  Coding应该经常遇到类似的问题，起初项目开发的原型阶段确实很顺，提完需求Agent很快就能把代码和单测一并交出来，跑一遍全是绿的。 可等代码量上去、跨文件改到后面几轮长会话时..",
+    "full_content": "大家使用 AI  Coding应该经常遇到类似的问题，起初项目开发的原型阶段确实很顺，提完需求Agent很快就能把代码和单测一并交出来，跑一遍全是绿的。 可等代码量上去、跨文件改到后面几轮长会话时..",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-25",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7723090322436374578",
+    "read_time": 1,
+    "id": "42534a29970590e4"
+  },
+  {
+    "title": "把 2 小时压到 20 分钟，客户却一天也没快：企业工作流的 AI 重设计",
+    "summary": "用约束理论与利特尔法则讲透给旧流程装 AI 为什么常常白忙：非瓶颈提速只会堆积在制品。给出四小时重设计方法、三类决策权矩阵与受控放量门禁。",
+    "full_content": "用约束理论与利特尔法则讲透给旧流程装 AI 为什么常常白忙：非瓶颈提速只会堆积在制品。给出四小时重设计方法、三类决策权矩阵与受控放量门禁。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-25",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7723059665290969107",
+    "read_time": 1,
+    "id": "e13c76854d99772d"
+  },
+  {
+    "title": "别急着换语言：Java 和 Go 做 Agent 的三条路线",
+    "summary": "从团队栈与接入成本、高并发长连接治理、生态演进速度、线上业务与离线算法边界拆解 Java 与 Go 做 Agent 的选型，讲清 Spring AI、Eino 与官方 Agent SDK 的落点。",
+    "full_content": "从团队栈与接入成本、高并发长连接治理、生态演进速度、线上业务与离线算法边界拆解 Java 与 Go 做 Agent 的选型，讲清 Spring AI、Eino 与官方 Agent SDK 的落点。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-25",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7723080415803818003",
+    "read_time": 1,
+    "id": "2e14b1a1302b20c5"
+  },
+  {
+    "title": "我把整个 AI 办公工作台塞进了一个本地 App：零后端、零登录、Key 不出本机",
+    "summary": "一个跑在你自己电脑上的 AI 办公工作台：对话、Agent、文档生产、工作流，全部本地优先。零后端、零登录、API Key 不出本机。聊聊架构怎么做、踩过哪些坑，以及许可证怎么选。",
+    "full_content": "一个跑在你自己电脑上的 AI 办公工作台：对话、Agent、文档生产、工作流，全部本地优先。零后端、零登录、API Key 不出本机。聊聊架构怎么做、踩过哪些坑，以及许可证怎么选。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-25",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7723092089442320393",
+    "read_time": 1,
+    "id": "1915e6743a9aa7a9"
+  },
+  {
     "title": "戴高乐之战：我写下你的名字",
     "summary": "评分：0片长：160分钟制片国家/地区：法国导演：安东·鲍德里主演：西蒙·阿布卡瑞安 / 尼尔斯·施内德 / 安娜玛丽亚·沃特鲁梅",
     "full_content": "评分：0<br />片长：160分钟<br />制片国家/地区：法国<br />导演：安东·鲍德里<br />主演：西蒙·阿布卡瑞安 / 尼尔斯·施内德 / 安娜玛丽亚·沃特鲁梅<br /><img src=\"https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938486989.webp\" />",
