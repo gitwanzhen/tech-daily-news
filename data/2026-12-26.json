@@ -958,5 +958,17 @@
     "url": "https://juejin.cn/post/7723117772741738536",
     "read_time": 1,
     "id": "01180943fcae9df8"
+  },
+  {
+    "title": "用 tldraw + Hono + 乐观锁状态机设计开源 AI 创作画布：Berryon 架构实践",
+    "summary": "先展示 4 个真实双画布与 Flow Agent 运行实例，再深入拆解 Berryon 的双运行形态架构、tldraw 空间 Agent 资源引用解耦闭环与 6 态乐观锁异步状态机。",
+    "full_content": "先展示 4 个真实双画布与 Flow Agent 运行实例，再深入拆解 Berryon 的双运行形态架构、tldraw 空间 Agent 资源引用解耦闭环与 6 态乐观锁异步状态机。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-26",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7723236085778513962",
+    "read_time": 1,
+    "id": "6c62f2b8330e6167"
   }
 ]
