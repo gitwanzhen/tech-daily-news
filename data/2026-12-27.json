@@ -610,5 +610,41 @@
     "url": "https://juejin.cn/post/7723429937798217755",
     "read_time": 1,
     "id": "fdf1961e5f6e9c88"
+  },
+  {
+    "title": "用闲置的 AI 积分，做了一个军事装备展示台",
+    "summary": "这是一个「军事爱好者系列展示台」仓库。每个装备一个独立目录，纯静态单页，全部资源本地存放，双击 `index.html` 就能离线浏览。",
+    "full_content": "这是一个「军事爱好者系列展示台」仓库。每个装备一个独立目录，纯静态单页，全部资源本地存放，双击 `index.html` 就能离线浏览。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-27",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7723621169450631222",
+    "read_time": 1,
+    "id": "c0e86b9b77cdc6c2"
+  },
+  {
+    "title": "用 WorkBuddy + ima 打造个人自增长知识库，夯爆了!",
+    "summary": "大家好，我是苍何。 公众号写到第 642 篇，AI 突然提醒我，第 612 篇有个问题没讲透。 前段时间我还挺焦虑的，每天被新模型、新工具推着跑，忙得忘了成长，也忘了生活。 后来我跟 AI 一起梳理了",
+    "full_content": "大家好，我是苍何。 公众号写到第 642 篇，AI 突然提醒我，第 612 篇有个问题没讲透。 前段时间我还挺焦虑的，每天被新模型、新工具推着跑，忙得忘了成长，也忘了生活。 后来我跟 AI 一起梳理了",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-27",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7723616282721746995",
+    "read_time": 1,
+    "id": "ae0da1b645b60020"
+  },
+  {
+    "title": "别再给每个 Agent 学一套操作了！让 Kona 统一管理",
+    "summary": "为了多 Agent 管理的极致操作体验而来：Kona 用一套操作体验统一管理 20+ Coding Agent。",
+    "full_content": "为了多 Agent 管理的极致操作体验而来：Kona 用一套操作体验统一管理 20+ Coding Agent。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-27",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7723616472899633190",
+    "read_time": 1,
+    "id": "f336d43a685a3ad0"
   }
 ]
