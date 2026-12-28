@@ -384,6 +384,66 @@
     "id": "a43db5697c4ed9df"
   },
   {
+    "title": "Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude",
+    "summary": "Claude Code 负责人 Boris Cherny 近日发了一条推文串，分享自己现在怎么用 Claude Code。开篇写的是：「我在 2024 年创建了 Claude Code。此后团队打造了很多新功能，模型也强了很多。距上次分享我...",
+    "full_content": "Claude Code 负责人 Boris Cherny 近日发了一条推文串，分享自己现在怎么用 Claude Code。开篇写的是：「我在 2024 年创建了 Claude Code。此后团队打造了很多新功能，模型也强了很多。距上次分享我的用法之后变了很多，现在的我用法和一年前不一样。」 据介绍，他现在 95% 的工作在 Projects 里完成，剩下 5% 用 Tag，已...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-28",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504599",
+    "read_time": 1,
+    "id": "3e721292ab71d080"
+  },
+  {
+    "title": "ChatGPT 用 8 秒游戏视频生成赛车游戏复制品，五年开发的原作者宣布退出行业",
+    "summary": "Rozz 是一名独立开发者，从 2021 年开始做一款名为“SPGP Super Polygon Grand Prix”的低多边形复古赛车游戏，并于 2024 年在 Steam 上架了抢先体验版。 12 月 14 日他发布了一段实机运行视频...",
+    "full_content": "Rozz 是一名独立开发者，从 2021 年开始做一款名为“SPGP Super Polygon Grand Prix”的低多边形复古赛车游戏，并于 2024 年在 Steam 上架了抢先体验版。 12 月 14 日他发布了一段实机运行视频，配文是：「花了五年做这款游戏，我要用老派的方式把它完成。没有 vibe，没有 token，只有硬干和热爱。」 网名为 drhalto 的用...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-28",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes",
+    "read_time": 1,
+    "id": "5f4848c4b43f2494"
+  },
+  {
+    "title": "AI 黑客不到 5 分钟就能拿到你的信息，反制的办法来了！",
+    "summary": "腾讯云安全最近办了第三届智能攻防挑战赛，来了 634 支队伍。选手各自派出 AI 黑客上场，直面对抗腾讯在赛场设下的反制手段。",
+    "full_content": "腾讯云安全最近办了第三届智能攻防挑战赛，来了 634 支队伍。选手各自派出 AI 黑客上场，直面对抗腾讯在赛场设下的反制手段。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-28",
+    "source": "开源中国",
+    "url": "https://my.oschina.net/u/4518156/blog/19864384",
+    "read_time": 1,
+    "id": "d991a72c91e669da"
+  },
+  {
+    "title": "当 AI 接手代码编写，软件工程师的角色正在发生怎样的变化？",
+    "summary": "一位工程师每天先留出几个小时，亲手写代码。另一位则发现，开发进度开始受制于自己审查代码、重跑测试的速度。南丹麦大学和奥胡斯大学的研究者先在一家软件开发公司研究了 10 名工程师的工作方式，随后又访谈了其他组织的 8 名工程师，追踪代码生成逐...",
+    "full_content": "一位工程师每天先留出几个小时，亲手写代码。另一位则发现，开发进度开始受制于自己审查代码、重跑测试的速度。南丹麦大学和奥胡斯大学的研究者先在一家软件开发公司研究了 10 名工程师的工作方式，随后又访谈了其他组织的 8 名工程师，追踪代码生成逐渐交给 AI 后，哪些工作占用了开发者的时间。受访者提到，他们会主动...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-28",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/doc/869",
+    "read_time": 1,
+    "id": "82a754982c733935"
+  },
+  {
+    "title": "《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic",
+    "summary": "写《大教堂与集市》的那位开源软件运动领袖 Eric S. Raymond（下简称 ESR），近日在社交媒体发表长文「击败 Anthropic 的计划 」，正式向阻止开源 AI 的“邪恶势力”宣战。他在帖子里说，自己之所以重新出山，是因为“任...",
+    "full_content": "写《大教堂与集市》的那位开源软件运动领袖 Eric S. Raymond（下简称 ESR），近日在社交媒体发表长文「击败 Anthropic 的计划 」，正式向阻止开源 AI 的“邪恶势力”宣战。他在帖子里说，自己之所以重新出山，是因为“任何对开源的足够严重的威胁，都会把我从替补席上拉起来”。 ESR 给出的判断很直接：Anthropic 正在做...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-28",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504594/esr-osai-defense",
+    "read_time": 1,
+    "id": "1da7571852e0ca4c"
+  },
+  {
     "title": "总书记强调病树该拔就拔该伐就伐",
     "summary": "总书记强调病树该拔就拔该伐就伐",
     "full_content": "总书记强调病树该拔就拔该伐就伐",
