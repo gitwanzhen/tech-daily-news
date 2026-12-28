@@ -456,6 +456,18 @@
     "id": "ab4a85327cf5b8ba"
   },
   {
+    "title": "MateOne v0.3.0 发布：13MB 开源多智能体工作台，免命令行一键运行、统一纳管 30 款 CLI 与真实 MCP，内置圆明园 3D 建模实战",
+    "summary": "MateOne v0.3.0 现已正式发布！项目采用 Apache-2.0 开源协议，前后端（Rust 执行面 + Java 21 企业控制面）同仓开源，个人单机零 Java 直接可用，零遥测、不强制登录，并已同步提供 GitHub + G...",
+    "full_content": "MateOne v0.3.0 现已正式发布！项目采用 Apache-2.0 开源协议，前后端（Rust 执行面 + Java 21 企业控制面）同仓开源，个人单机零 Java 直接可用，零遥测、不强制登录，并已同步提供 GitHub + Gitee 双源发布与 Ed25519 签名自动更新。 随着 Claude Code、Codex、Gemini CLI、Kimi Code、Qwen Code、CodeBuddy 等本地编程...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-26",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504562/mateone-0-3-0-released",
+    "read_time": 1,
+    "id": "fdb905aed1171fa9"
+  },
+  {
     "title": "以实际行动迎接党的二十一大胜利召开",
     "summary": "以实际行动迎接党的二十一大胜利召开",
     "full_content": "以实际行动迎接党的二十一大胜利召开",
