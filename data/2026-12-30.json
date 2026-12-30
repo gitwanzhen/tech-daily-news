@@ -156,6 +156,42 @@
     "id": "18040bc1879f12a8"
   },
   {
+    "title": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
+    "summary": "谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 Ca...",
+    "full_content": "谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 Carbon。 公告由 Google 安全工程副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 署名。同日，母公司 Alph...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-30",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
+    "read_time": 1,
+    "id": "399ab68d6e5406e7"
+  },
+  {
+    "title": "英伟达开源 Agent 框架“nano-code2video”，用代码生成 3D 场景",
+    "summary": "英伟达LongAI团队研究员陈玉康（Yukang Chen）近日在社交平台上宣布Agent框架“nano-code2video”正式开源，这是一个能通过代码生成可编辑3D场景的智能体。 据介绍，nano-code2video源自英伟达的研究...",
+    "full_content": "英伟达LongAI团队研究员陈玉康（Yukang Chen）近日在社交平台上宣布Agent框架“nano-code2video”正式开源，这是一个能通过代码生成可编辑3D场景的智能体。 据介绍，nano-code2video源自英伟达的研究性项目nanolize。nanolize最初旨在通过AI技术精简臃肿的代码库，减少Token消耗。随着研究的深入，团队探索了AI在复杂创意...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-30",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504665/nvidia-nanolize-code2video",
+    "read_time": 1,
+    "id": "731ab633f4c231bc"
+  },
+  {
+    "title": "Easysearch 3.0.0 正式发布：全面升级 Lucene 10，AI 搜索与向量检索能力再进阶",
+    "summary": "INFINI Easysearch 3.0.0 正式发布。作为 Easysearch 的重要大版本，本次升级围绕搜索内核、AI 向量检索、数据生命周期管理及集群性能等方面进行了全面增强。新版本基于 Apache Lucene 10.5.2 ...",
+    "full_content": "INFINI Easysearch 3.0.0 正式发布。作为 Easysearch 的重要大版本，本次升级围绕搜索内核、AI 向量检索、数据生命周期管理及集群性能等方面进行了全面增强。新版本基于 Apache Lucene 10.5.2 构建，进一步完善原生向量检索能力，新增 OSQ HNSW、OSQ Disk 两种向量量化索引方案，并增强语义搜索、混合搜索及可搜索快照归...",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-30",
+    "source": "开源中国",
+    "url": "https://www.oschina.net/news/504664/easysearch-3-0-0-release",
+    "read_time": 1,
+    "id": "e11409ee86191f71"
+  },
+  {
     "title": "自信站在世界舞台中央",
     "summary": "自信站在世界舞台中央",
     "full_content": "自信站在世界舞台中央",
@@ -370,5 +406,65 @@
     "url": "https://juejin.cn/post/7724628187338113060",
     "read_time": 1,
     "id": "3135dffa8ba5a0b6"
+  },
+  {
+    "title": "2026 年度总结：AI 给我带来压迫、迷茫、无力的一年",
+    "summary": "2026年职场与气温双冷。AI从代码提示跃升为能操作电脑的Agent，重创初级岗位，全面AI化。同行裸辞被裁，公司借AI压榨；技术贬值，学习停滞。年过30前路迷茫，幸无负债有存款，容错率只在一念间。",
+    "full_content": "2026年职场与气温双冷。AI从代码提示跃升为能操作电脑的Agent，重创初级岗位，全面AI化。同行裸辞被裁，公司借AI压榨；技术贬值，学习停滞。年过30前路迷茫，幸无负债有存款，容错率只在一念间。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-30",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7724970283995906075",
+    "read_time": 1,
+    "id": "f2ba75ab3648501e"
+  },
+  {
+    "title": "一座楚墓，三卷帛书，八十年归途",
+    "summary": "一只竹箱、一只铁筒和一只旧鞋盒盖，怎样串起三卷帛书的归途？沿着档案与实物线索，回看从长沙出土到三卷团圆的八十年。文中五幅时间图和神话插画为 AI 示意。",
+    "full_content": "一只竹箱、一只铁筒和一只旧鞋盒盖，怎样串起三卷帛书的归途？沿着档案与实物线索，回看从长沙出土到三卷团圆的八十年。文中五幅时间图和神话插画为 AI 示意。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-30",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7724967312226877466",
+    "read_time": 1,
+    "id": "0ee90f9d811c2680"
+  },
+  {
+    "title": "1.3K Star！真正的开源\"导演\"工作台，写脚本、分镜、剪辑一条龙！",
+    "summary": "最近 AI 视频生成彻底进入了\"大模型军备竞赛\"阶段。 Seedance、Kling、HappyWan、MiniMax H3、MAGI、Muse……各家模型轮着刷榜，谁都想定义下一代视频生成的标准。",
+    "full_content": "最近 AI 视频生成彻底进入了\"大模型军备竞赛\"阶段。 Seedance、Kling、HappyWan、MiniMax H3、MAGI、Muse……各家模型轮着刷榜，谁都想定义下一代视频生成的标准。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-30",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7724975450510049343",
+    "read_time": 1,
+    "id": "6ea513b5c627e1f6"
+  },
+  {
+    "title": "22万星开源神器Orca保姆级教程：一个窗口管9个AI干活，Claude额度省一大半",
+    "summary": "GitHub 22.4 万星 MIT 开源 Orca 保姆级教程：一个窗口管多家 AI 并行干活不打架，实测 11,066 次智能体、3,159 个 PR，旗舰额度省一大半，手机 5 秒远程改代码。",
+    "full_content": "GitHub 22.4 万星 MIT 开源 Orca 保姆级教程：一个窗口管多家 AI 并行干活不打架，实测 11,066 次智能体、3,159 个 PR，旗舰额度省一大半，手机 5 秒远程改代码。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-30",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7724967312226730010",
+    "read_time": 1,
+    "id": "bf833d3b0e006602"
+  },
+  {
+    "title": "深入浅出 Ponytail - 2: 它解决什么问题？",
+    "summary": "AI 写代码为什么总爱过度工程？从用户、模型、上下文三层拆解原因，讲清 Ponytail 的七级决策梯：先理解问题，再停在第一个站得住的梯级。",
+    "full_content": "AI 写代码为什么总爱过度工程？从用户、模型、上下文三层拆解原因，讲清 Ponytail 的七级决策梯：先理解问题，再停在第一个站得住的梯级。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-30",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7724924160876118067",
+    "read_time": 1,
+    "id": "1db99d68fdb7896b"
   }
 ]
