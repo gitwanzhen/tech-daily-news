@@ -466,5 +466,29 @@
     "url": "https://juejin.cn/post/7724924160876118067",
     "read_time": 1,
     "id": "1db99d68fdb7896b"
+  },
+  {
+    "title": "大厂的炫技之作：为了一个 56px 的小图标，Google 居然手写了 100KB+ 原生 WebGL 2.0",
+    "summary": "没用 Three.js 也没用一张贴图，拆解 Gemini 56px 3D 图标背后的原生 WebGL 2.0、防卡死拖拽、解析弹簧、OKLab 混色与双 Pass 软阴影，附源码与试玩。",
+    "full_content": "没用 Three.js 也没用一张贴图，拆解 Gemini 56px 3D 图标背后的原生 WebGL 2.0、防卡死拖拽、解析弹簧、OKLab 混色与双 Pass 软阴影，附源码与试玩。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-30",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7724934723701194771",
+    "read_time": 1,
+    "id": "2c54d812ed99ff97"
+  },
+  {
+    "title": "别再把 Nginx 当成“网关”的全部了：从反向代理到 AI Gateway，一文吃透网关核心原理与避坑",
+    "summary": "以前学后端，我总觉得“网关”是个离自己很远的大厂名词——好像只有几十个微服务、上了 K8s 才配提它。",
+    "full_content": "以前学后端，我总觉得“网关”是个离自己很远的大厂名词——好像只有几十个微服务、上了 K8s 才配提它。",
+    "category": "ai",
+    "categoryName": "AI/大模型",
+    "date": "2026-12-30",
+    "source": "掘金",
+    "url": "https://juejin.cn/post/7724985518815363107",
+    "read_time": 1,
+    "id": "d25cd476ed76acc4"
   }
 ]
